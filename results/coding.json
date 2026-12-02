@@ -214,20 +214,20 @@
    "dev": {
     "n": 36,
     "correct": 3,
-    "miscoded": 3,
-    "to_coder": 30,
+    "miscoded": 0,
+    "to_coder": 33,
     "by_kind": {
      "misspelling": {
       "n": 4,
       "correct": 0,
-      "miscoded": 2,
-      "to_coder": 2
+      "miscoded": 0,
+      "to_coder": 4
      },
      "synonym": {
       "n": 2,
       "correct": 0,
-      "miscoded": 1,
-      "to_coder": 1
+      "miscoded": 0,
+      "to_coder": 2
      },
      "abbreviation": {
       "n": 5,
@@ -265,14 +265,14 @@
    "test": {
     "n": 107,
     "correct": 18,
-    "miscoded": 7,
-    "to_coder": 82,
+    "miscoded": 0,
+    "to_coder": 89,
     "by_kind": {
      "misspelling": {
       "n": 14,
       "correct": 1,
-      "miscoded": 7,
-      "to_coder": 6
+      "miscoded": 0,
+      "to_coder": 13
      },
      "synonym": {
       "n": 7,
@@ -332,9 +332,9 @@
     "note": "score 93"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
+    "pt": "",
     "llt": "",
-    "note": "spelling mismatch"
+    "note": "no answer: to the coder"
    }
   },
   {
@@ -353,9 +353,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
+    "pt": "",
     "llt": "",
-    "note": "spelling mismatch"
+    "note": "no answer: to the coder"
    }
   },
   {
@@ -374,9 +374,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
+    "pt": "",
     "llt": "",
-    "note": "spelling mismatch"
+    "note": "no answer: to the coder"
    }
   },
   {
@@ -416,9 +416,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
+    "pt": "",
     "llt": "",
-    "note": "spelling mismatch"
+    "note": "no answer: to the coder"
    }
   },
   {
@@ -437,9 +437,9 @@
     "note": "score 91"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
+    "pt": "",
     "llt": "",
-    "note": "spelling mismatch"
+    "note": "no answer: to the coder"
    }
   },
   {
@@ -458,9 +458,9 @@
     "note": "score 94"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
+    "pt": "",
     "llt": "",
-    "note": "spelling mismatch"
+    "note": "no answer: to the coder"
    }
   },
   {
@@ -500,9 +500,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
+    "pt": "",
     "llt": "",
-    "note": "spelling mismatch"
+    "note": "no answer: to the coder"
    }
   },
   {
@@ -521,9 +521,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
+    "pt": "",
     "llt": "",
-    "note": "spelling mismatch"
+    "note": "no answer: to the coder"
    }
   },
   {
@@ -542,9 +542,9 @@
     "note": "score 88"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
+    "pt": "",
     "llt": "",
-    "note": "spelling mismatch"
+    "note": "no answer: to the coder"
    }
   },
   {
@@ -563,9 +563,9 @@
     "note": "score 92"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
+    "pt": "",
     "llt": "",
-    "note": "spelling mismatch"
+    "note": "no answer: to the coder"
    }
   },
   {
@@ -3321,9 +3321,9 @@
   }
  ],
  "llm_usage": {
-  "cost_usd": 0.00241065,
-  "tokens": 6855,
+  "cost_usd": 0.0,
+  "tokens": 0,
   "calls": 9,
-  "errors": 8
+  "errors": 9
  }
 }
