@@ -107,8 +107,12 @@ def metrics(q: pd.DataFrame, cut: date = CUT_DATE) -> dict:
     closed = q[q.status == "closed"]
     open_ = q[q.status != "closed"]
     age = (pd.Timestamp(cut) - pd.to_datetime(open_.opened)).dt.days
-    by_site = q.groupby("site").agg(queries=("query_id", "size"), open=("status", lambda s: (s != "closed").sum()),
-                                    median_days_to_close=("days_open", "median")).reset_index()  # fmt: skip
+    by_site = (
+        q.groupby("site")
+        .agg(queries=("query_id", "size"), open=("status", lambda s: (s != "closed").sum()))
+        .reset_index()
+    )
+    by_site["median_days_to_close"] = by_site.site.map(closed.groupby("site").days_open.median())
     return {
         "queries": len(q),
         "closed": len(closed),

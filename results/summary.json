@@ -267,7 +267,7 @@
     "site": "701",
     "queries": 72,
     "open": 22,
-    "median_days_to_close": 31.0
+    "median_days_to_close": 26.0
    },
    {
     "site": "702",
@@ -285,7 +285,7 @@
     "site": "704",
     "queries": 59,
     "open": 19,
-    "median_days_to_close": 32.0
+    "median_days_to_close": 27.0
    },
    {
     "site": "705",
@@ -333,13 +333,13 @@
     "site": "713",
     "queries": 31,
     "open": 11,
-    "median_days_to_close": 34.0
+    "median_days_to_close": 26.0
    },
    {
     "site": "714",
     "queries": 17,
     "open": 4,
-    "median_days_to_close": 36.0
+    "median_days_to_close": 31.0
    },
    {
     "site": "715",
@@ -357,7 +357,7 @@
     "site": "717",
     "queries": 20,
     "open": 2,
-    "median_days_to_close": 20.5
+    "median_days_to_close": 20.0
    },
    {
     "site": "718",
