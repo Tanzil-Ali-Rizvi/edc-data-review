@@ -78,6 +78,8 @@ async def main() -> None:
                  "fuzzy match": [d.fuzzy(r["verbatim"]) for r in rows]}  # fmt: skip
     if os.getenv("GROQ_API_KEY"):
         coded, usage = await llm_code([r["verbatim"] for r in rows], d, GatewayChat())
+        if usage["errors"] > usage["calls"] / 2:
+            sys.exit(f"LLM coder failed on {usage['errors']} of {usage['calls']} calls (see errors above); results not written")
         coded_all["autoencoder + LLM"] = coded
         res["llm_usage"] = usage
     for name, coded in coded_all.items():
