@@ -1,5 +1,5 @@
 {
- "model": "openai/gpt-oss-120b",
+ "model": "qwen/qwen3.8-27b",
  "verbatims": 143,
  "coders": {
   "autoencoder": {
@@ -213,105 +213,105 @@
   "autoencoder + LLM": {
    "dev": {
     "n": 36,
-    "correct": 3,
-    "miscoded": 3,
-    "to_coder": 30,
+    "correct": 35,
+    "miscoded": 1,
+    "to_coder": 0,
     "by_kind": {
      "misspelling": {
       "n": 4,
-      "correct": 0,
-      "miscoded": 2,
-      "to_coder": 2
+      "correct": 4,
+      "miscoded": 0,
+      "to_coder": 0
      },
      "synonym": {
       "n": 2,
-      "correct": 0,
-      "miscoded": 1,
-      "to_coder": 1
+      "correct": 2,
+      "miscoded": 0,
+      "to_coder": 0
      },
      "abbreviation": {
       "n": 5,
-      "correct": 0,
+      "correct": 5,
       "miscoded": 0,
-      "to_coder": 5
+      "to_coder": 0
      },
      "lay term": {
       "n": 21,
-      "correct": 3,
-      "miscoded": 0,
-      "to_coder": 18
+      "correct": 20,
+      "miscoded": 1,
+      "to_coder": 0
      },
      "extra detail": {
       "n": 1,
-      "correct": 0,
+      "correct": 1,
       "miscoded": 0,
-      "to_coder": 1
+      "to_coder": 0
      },
      "combined events": {
       "n": 1,
-      "correct": 0,
+      "correct": 1,
       "miscoded": 0,
-      "to_coder": 1
+      "to_coder": 0
      },
      "vague": {
       "n": 2,
-      "correct": 0,
+      "correct": 2,
       "miscoded": 0,
-      "to_coder": 2
+      "to_coder": 0
      }
     },
-    "accuracy": 0.08333333333333333
+    "accuracy": 0.9722222222222222
    },
    "test": {
     "n": 107,
-    "correct": 18,
-    "miscoded": 7,
-    "to_coder": 82,
+    "correct": 103,
+    "miscoded": 4,
+    "to_coder": 0,
     "by_kind": {
      "misspelling": {
       "n": 14,
-      "correct": 1,
-      "miscoded": 7,
-      "to_coder": 6
+      "correct": 14,
+      "miscoded": 0,
+      "to_coder": 0
      },
      "synonym": {
       "n": 7,
-      "correct": 2,
-      "miscoded": 0,
-      "to_coder": 5
+      "correct": 6,
+      "miscoded": 1,
+      "to_coder": 0
      },
      "abbreviation": {
       "n": 14,
-      "correct": 1,
+      "correct": 14,
       "miscoded": 0,
-      "to_coder": 13
+      "to_coder": 0
      },
      "lay term": {
       "n": 60,
-      "correct": 13,
-      "miscoded": 0,
-      "to_coder": 47
+      "correct": 57,
+      "miscoded": 3,
+      "to_coder": 0
      },
      "extra detail": {
       "n": 3,
-      "correct": 0,
+      "correct": 3,
       "miscoded": 0,
-      "to_coder": 3
+      "to_coder": 0
      },
      "combined events": {
       "n": 4,
-      "correct": 0,
+      "correct": 4,
       "miscoded": 0,
-      "to_coder": 4
+      "to_coder": 0
      },
      "vague": {
       "n": 5,
-      "correct": 1,
+      "correct": 5,
       "miscoded": 0,
-      "to_coder": 4
+      "to_coder": 0
      }
     },
-    "accuracy": 0.16822429906542055
+    "accuracy": 0.9626168224299065
    }
   }
  },
@@ -332,9 +332,9 @@
     "note": "score 93"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
-    "llt": "",
-    "note": "spelling mismatch"
+    "pt": "HEADACHE",
+    "llt": "HEADACHE",
+    "note": "Typo for headache"
    }
   },
   {
@@ -353,9 +353,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
-    "llt": "",
-    "note": "spelling mismatch"
+    "pt": "DIZZINESS",
+    "llt": "DIZZY",
+    "note": "Typo for dizzy"
    }
   },
   {
@@ -374,9 +374,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
-    "llt": "",
-    "note": "spelling mismatch"
+    "pt": "DIARRHOEA",
+    "llt": "DIARRHEA",
+    "note": "Typo for diarrhea"
    }
   },
   {
@@ -416,9 +416,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
-    "llt": "",
-    "note": "spelling mismatch"
+    "pt": "NAUSEA",
+    "llt": "NAUSEA",
+    "note": "Adjective for nausea"
    }
   },
   {
@@ -437,9 +437,9 @@
     "note": "score 91"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
-    "llt": "",
-    "note": "spelling mismatch"
+    "pt": "NAUSEA",
+    "llt": "NAUSEA",
+    "note": "Typo for nausea"
    }
   },
   {
@@ -458,9 +458,9 @@
     "note": "score 94"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
-    "llt": "",
-    "note": "spelling mismatch"
+    "pt": "VOMITING",
+    "llt": "VOMITING",
+    "note": "Typo for vomiting"
    }
   },
   {
@@ -500,9 +500,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
-    "llt": "",
-    "note": "spelling mismatch"
+    "pt": "APPLICATION SITE ERYTHEMA",
+    "llt": "APPLICATION SITE ERYTHEMA",
+    "note": "Erythema at patch site"
    }
   },
   {
@@ -521,9 +521,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
-    "llt": "",
-    "note": "spelling mismatch"
+    "pt": "SYNCOPE",
+    "llt": "SYNCOPE",
+    "note": "Typo for syncope"
    }
   },
   {
@@ -542,9 +542,9 @@
     "note": "score 88"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
-    "llt": "",
-    "note": "spelling mismatch"
+    "pt": "INSOMNIA",
+    "llt": "INSOMNIA",
+    "note": "Typo for insomnia"
    }
   },
   {
@@ -563,9 +563,9 @@
     "note": "score 92"
    },
    "autoencoder + LLM": {
-    "pt": "QUERY",
-    "llt": "",
-    "note": "spelling mismatch"
+    "pt": "FATIGUE",
+    "llt": "FATIGUE",
+    "note": "Typo for fatigue"
    }
   },
   {
@@ -584,9 +584,9 @@
     "note": "score 93"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "NASOPHARYNGITIS",
+    "llt": "NASOPHARYNGITIS",
+    "note": "Typo for nasopharyngitis"
    }
   },
   {
@@ -605,9 +605,9 @@
     "note": "score 92"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "HYPERTENSION",
+    "llt": "HYPERTENSION",
+    "note": "Typo for hypertension"
    }
   },
   {
@@ -626,9 +626,9 @@
     "note": "score 97"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ATRIAL FIBRILLATION",
+    "llt": "ATRIAL FIBRILLATION",
+    "note": "Exact match"
    }
   },
   {
@@ -647,9 +647,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "CONTUSION",
+    "llt": "CONTUSION",
+    "note": "Contusion left arm"
    }
   },
   {
@@ -668,9 +668,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ANXIETY",
+    "llt": "ANXIETY",
+    "note": "Typo for anxiety"
    }
   },
   {
@@ -689,9 +689,9 @@
     "note": "score 94"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "URTICARIA",
+    "llt": "URTICARIA",
+    "note": "Urticara is a common misspelling of Urticaria"
    }
   },
   {
@@ -710,9 +710,9 @@
     "note": "score 96"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "PALPITATIONS",
+    "llt": "PALPITATIONS",
+    "note": "Typo for Palpitations"
    }
   },
   {
@@ -731,9 +731,9 @@
     "note": "score 93"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "CONJUNCTIVITIS",
+    "llt": "CONJUNCTIVITIS",
+    "note": "Typo for Conjunctivitis"
    }
   },
   {
@@ -752,9 +752,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "URINARY TRACT INFECTION",
+    "llt": "URINARY TRACT INFECTION",
+    "note": "UTI is standard abbreviation for Urinary Tract Infection"
    }
   },
   {
@@ -773,9 +773,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "UPPER RESPIRATORY TRACT INFECTION",
+    "llt": "UPPER RESPIRATORY TRACT INFECTION",
+    "note": "URI is standard abbreviation for Upper Respiratory Infection"
    }
   },
   {
@@ -794,9 +794,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "HYPERTENSION",
+    "llt": "HYPERTENSION",
+    "note": "HTN is standard abbreviation for Hypertension"
    }
   },
   {
@@ -815,9 +815,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ATRIAL FIBRILLATION",
+    "llt": "ATRIAL FIBRILLATION",
+    "note": "AFib is standard abbreviation for Atrial Fibrillation"
    }
   },
   {
@@ -836,9 +836,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ATRIAL FIBRILLATION",
+    "llt": "ATRIAL FIBRILLATION",
+    "note": "A-Fib with RVR is coded to the primary arrhythmia Atrial Fibrillation"
    }
   },
   {
@@ -857,9 +857,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "MYOCARDIAL INFARCTION",
+    "llt": "MYOCARDIAL INFARCTION",
+    "note": "MI is standard abbreviation for Myocardial Infarction"
    }
   },
   {
@@ -878,9 +878,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "TRANSIENT ISCHAEMIC ATTACK",
+    "llt": "TRANSIENT ISCHAEMIC ATTACK",
+    "note": "TIA is standard abbreviation for Transient Ischaemic Attack"
    }
   },
   {
@@ -899,9 +899,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "DYSPNOEA",
+    "llt": "DYSPNOEA",
+    "note": "SOB is standard abbreviation for Shortness of Breath (Dyspnoea)"
    }
   },
   {
@@ -920,9 +920,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "BACK PAIN",
+    "llt": "LOW BACK PAIN",
+    "note": "LBP is standard abbreviation for Low Back Pain"
    }
   },
   {
@@ -941,9 +941,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "BENIGN PROSTATIC HYPERPLASIA",
+    "llt": "BENIGN PROSTATIC HYPERPLASIA",
+    "note": "BPH is standard abbreviation for Benign Prostatic Hyperplasia"
    }
   },
   {
@@ -962,9 +962,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "VENTRICULAR EXTRASYSTOLES",
+    "llt": "VENTRICULAR EXTRASYSTOLES",
+    "note": "PVCS stands for Premature Ventricular Contractions"
    }
   },
   {
@@ -983,9 +983,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "SUPRAVENTRICULAR EXTRASYSTOLES",
+    "llt": "SUPRAVENTRICULAR EXTRASYSTOLES",
+    "note": "PACS stands for Premature Atrial Contractions"
    }
   },
   {
@@ -1004,9 +1004,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "BUNDLE BRANCH BLOCK RIGHT",
+    "llt": "INCOMPLETE RIGHT BUNDLE BRANCH BLOCK",
+    "note": "RBBB maps to the specific LLT under BUNDLE BRANCH BLOCK RIGHT"
    }
   },
   {
@@ -1025,9 +1025,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ATRIOVENTRICULAR BLOCK SECOND DEGREE",
+    "llt": "AV BLOCK SECOND DEGREE",
+    "note": "Direct match to LLT under ATRIOVENTRICULAR BLOCK SECOND DEGREE"
    }
   },
   {
@@ -1046,9 +1046,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ELECTROCARDIOGRAM ST SEGMENT DEPRESSION",
+    "llt": "ST SEGMENT DEPRESSED",
+    "note": "Direct match to LLT under ELECTROCARDIOGRAM ST SEGMENT DEPRESSION"
    }
   },
   {
@@ -1088,9 +1088,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "WOLFF-PARKINSON-WHITE SYNDROME",
+    "llt": "WOLFF-PARKINSON-WHITE SYNDROME",
+    "note": "WPW is the abbreviation for this PT, which has no LLTs"
    }
   },
   {
@@ -1109,9 +1109,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "BLOOD CREATINE PHOSPHOKINASE INCREASED",
+    "llt": "CPK INCREASE",
+    "note": "Direct match to LLT under BLOOD CREATINE PHOSPHOKINASE INCREASED"
    }
   },
   {
@@ -1130,9 +1130,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "WHITE BLOOD CELL COUNT INCREASED",
+    "llt": "WBC INCREASED",
+    "note": "Direct match to LLT under WHITE BLOOD CELL COUNT INCREASED"
    }
   },
   {
@@ -1151,9 +1151,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "BLOOD GLUCOSE INCREASED",
+    "llt": "GLUCOSE INCREASED",
+    "note": "Direct match to LLT under BLOOD GLUCOSE INCREASED"
    }
   },
   {
@@ -1172,9 +1172,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "APPLICATION SITE PRURITUS",
+    "llt": "APPLICATION SITE ITCHING",
+    "note": "Direct match to LLT under APPLICATION SITE PRURITUS"
    }
   },
   {
@@ -1193,9 +1193,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "PRURITUS GENERALISED",
+    "llt": "GENERALIZED PRURITUS",
+    "note": "Direct match to LLT under PRURITUS GENERALISED"
    }
   },
   {
@@ -1214,9 +1214,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "APPLICATION SITE ERYTHEMA",
+    "llt": "APPLICATION SITE REDNESS",
+    "note": "Direct match to LLT under APPLICATION SITE ERYTHEMA"
    }
   },
   {
@@ -1235,9 +1235,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ERYTHEMA",
+    "llt": "SKIN RED",
+    "note": "Direct match to LLT under ERYTHEMA"
    }
   },
   {
@@ -1256,9 +1256,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "VOMITING",
+    "llt": "EMESIS",
+    "note": "Direct match to LLT under VOMITING"
    }
   },
   {
@@ -1277,9 +1277,9 @@
     "note": "score 95"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "STOMACH DISCOMFORT",
+    "llt": "STOMACH UPSET",
+    "note": "Direct match to LLT under STOMACH DISCOMFORT"
    }
   },
   {
@@ -1340,9 +1340,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "FLATULENCE",
+    "llt": "GAS",
+    "note": "Direct match to LLT under FLATULENCE"
    }
   },
   {
@@ -1361,9 +1361,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ABDOMINAL PAIN",
+    "llt": "ABDOMINAL CRAMPS",
+    "note": "Stomach ache is best mapped to the LLT under ABDOMINAL PAIN"
    }
   },
   {
@@ -1424,9 +1424,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "INFLUENZA",
+    "llt": "FLU",
+    "note": "Direct match to LLT under INFLUENZA"
    }
   },
   {
@@ -1445,9 +1445,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "NASAL CONGESTION",
+    "llt": "NOSE CONGESTION",
+    "note": "Direct match to LLT under NASAL CONGESTION"
    }
   },
   {
@@ -1529,9 +1529,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "DYSPNOEA",
+    "llt": "SHORTNESS OF BREATH",
+    "note": "Direct match to LLT under DYSPNOEA"
    }
   },
   {
@@ -1550,9 +1550,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "SYNCOPE",
+    "llt": "FAINTING",
+    "note": "Direct match to LLT under SYNCOPE"
    }
   },
   {
@@ -1571,9 +1571,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "SYNCOPE",
+    "llt": "FAINTING",
+    "note": "Synonym for fainting/syncope"
    }
   },
   {
@@ -1592,9 +1592,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "FALL",
+    "llt": "FALLING DOWN",
+    "note": "Direct match to LLT under FALL"
    }
   },
   {
@@ -1613,9 +1613,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "CONTUSION",
+    "llt": "BRUISE",
+    "note": "Direct match to LLT under CONTUSION"
    }
   },
   {
@@ -1655,9 +1655,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "EXCORIATION",
+    "llt": "ABRASION NOS",
+    "note": "Scrape is a type of abrasion; LLT under EXCORIATION"
    }
   },
   {
@@ -1676,9 +1676,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "HIP FRACTURE",
+    "llt": "FRACTURED HIP",
+    "note": "Direct match to LLT under HIP FRACTURE"
    }
   },
   {
@@ -1697,9 +1697,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "SOMNOLENCE",
+    "llt": "SLEEPINESS",
+    "note": "Direct match to LLT under SOMNOLENCE"
    }
   },
   {
@@ -1739,9 +1739,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "INSOMNIA",
+    "llt": "DIFFICULTY SLEEPING",
+    "note": "Direct match to LLT under INSOMNIA"
    }
   },
   {
@@ -1760,9 +1760,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "INSOMNIA",
+    "llt": "DIFFICULTY SLEEPING",
+    "note": "Inability to fall asleep is insomnia"
    }
   },
   {
@@ -1823,9 +1823,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ASTHENIA",
+    "llt": "LOWER EXTREMITIES WEAKNESS OF",
+    "note": "Direct match to LLT under ASTHENIA"
    }
   },
   {
@@ -1844,9 +1844,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "MUSCLE SPASMS",
+    "llt": "CRAMP",
+    "note": "Direct match to LLT under MUSCLE SPASMS"
    }
   },
   {
@@ -1865,9 +1865,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ARTHRALGIA",
+    "llt": "GENERALIZED JOINT PAIN",
+    "note": "Direct match to LLT under ARTHRALGIA"
    }
   },
   {
@@ -1886,9 +1886,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ARTHRALGIA",
+    "llt": "KNEE PAIN",
+    "note": "Sore knees maps to knee pain"
    }
   },
   {
@@ -1907,9 +1907,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "SHOULDER PAIN",
+    "llt": "SHOULDER PAIN",
+    "note": "Pain in right shoulder maps to shoulder pain"
    }
   },
   {
@@ -1928,9 +1928,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Side pain is vague (could be flank, chest, etc.)"
    }
   },
   {
@@ -1949,9 +1949,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "OEDEMA PERIPHERAL",
+    "llt": "ANKLE EDEMA",
+    "note": "Swollen ankles maps to ankle edema"
    }
   },
   {
@@ -1970,9 +1970,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "OEDEMA PERIPHERAL",
+    "llt": "LEG EDEMA",
+    "note": "Leg swelling maps to leg edema"
    }
   },
   {
@@ -1991,9 +1991,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "APPLICATION SITE SWELLING",
+    "llt": "APPLICATION SITE SWELLING",
+    "note": "Swelling at patch site is application site swelling"
    }
   },
   {
@@ -2012,9 +2012,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "HYPERHIDROSIS",
+    "llt": "SWEATING",
+    "note": "Sweating a lot maps to sweating"
    }
   },
   {
@@ -2033,9 +2033,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "HYPERHIDROSIS",
+    "llt": "SWEATING INCREASED",
+    "note": "Excessive sweating maps to sweating increased"
    }
   },
   {
@@ -2054,9 +2054,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "APPLICATION SITE PERSPIRATION",
+    "llt": "APPLICATION SITE PERSPIRATION",
+    "note": "Sweaty under the patch is application site perspiration"
    }
   },
   {
@@ -2075,9 +2075,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "COLD SWEAT",
+    "llt": "COLD SWEAT",
+    "note": "Clammy typically refers to cold sweat"
    }
   },
   {
@@ -2096,9 +2096,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "CHILLS",
+    "llt": "CHILLS",
+    "note": "Shivering maps to chills"
    }
   },
   {
@@ -2138,9 +2138,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "BODY TEMPERATURE INCREASED",
+    "llt": "TEMPERATURE ELEVATION",
+    "note": "Raised temperature maps to temperature elevation"
    }
   },
   {
@@ -2159,9 +2159,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "SALIVARY HYPERSECRETION",
+    "llt": "HYPERSALIVATION",
+    "note": "Drooling maps to hypersalivation"
    }
   },
   {
@@ -2180,9 +2180,9 @@
     "note": "score 89"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "SALIVARY HYPERSECRETION",
+    "llt": "INCREASED SALIVATION",
+    "note": "Increased saliva maps to increased salivation"
    }
   },
   {
@@ -2201,9 +2201,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "DECREASED APPETITE",
+    "llt": "DECREASED APPETITE",
+    "note": "Not hungry maps to decreased appetite"
    }
   },
   {
@@ -2222,9 +2222,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "INCREASED APPETITE",
+    "llt": "INCREASED APPETITE",
+    "note": "Eating more than usual indicates increased appetite"
    }
   },
   {
@@ -2243,9 +2243,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "WEIGHT DECREASED",
+    "llt": "WEIGHT LOSS",
+    "note": "Lost weight maps to weight loss"
    }
   },
   {
@@ -2264,9 +2264,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "CONFUSIONAL STATE",
+    "llt": "CONFUSION",
+    "note": "Confused maps to confusion"
    }
   },
   {
@@ -2285,9 +2285,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "DISORIENTATION",
+    "llt": "DISORIENTATION",
+    "note": "Disoriented maps to disorientation"
    }
   },
   {
@@ -2306,9 +2306,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Two distinct events: restlessness and agitation"
    }
   },
   {
@@ -2327,9 +2327,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "DEPRESSED MOOD",
+    "llt": "DEPRESSED MOOD",
+    "note": "Feeling down maps to depressed mood"
    }
   },
   {
@@ -2348,9 +2348,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "ANXIETY",
+    "llt": "FEELING ANXIOUS",
+    "note": "Nervousness maps to feeling anxious"
    }
   },
   {
@@ -2369,9 +2369,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "IRRITABILITY",
+    "llt": "IRRITABILITY",
+    "note": "Cranky maps to irritability"
    }
   },
   {
@@ -2390,9 +2390,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "BALANCE DISORDER",
+    "llt": "UNSTEADINESS",
+    "note": "Unsteady on feet maps to unsteadiness"
    }
   },
   {
@@ -2411,9 +2411,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "VERTIGO",
+    "llt": "VERTIGO",
+    "note": "Room spinning is a classic description of vertigo"
    }
   },
   {
@@ -2432,9 +2432,9 @@
     "note": "score 96"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "DIZZINESS",
+    "llt": "LIGHTHEADEDNESS",
+    "note": "Lightheaded maps to lightheadedness"
    }
   },
   {
@@ -2453,9 +2453,9 @@
     "note": "score 89"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "VISION BLURRED",
+    "llt": "BLURRED VISION",
+    "note": "Blurry vision maps to blurred vision"
    }
   },
   {
@@ -2474,9 +2474,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "CONJUNCTIVITIS",
+    "llt": "CONJUNCTIVITIS",
+    "note": "Pink eye is a common term for conjunctivitis"
    }
   },
   {
@@ -2495,9 +2495,9 @@
     "note": "score 95"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "EAR INFECTION",
+    "llt": "EAR INFECTION",
+    "note": "Ear infection left maps to ear infection"
    }
   },
   {
@@ -2537,9 +2537,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "POLLAKIURIA",
+    "llt": "URINARY FREQUENCY",
+    "note": "Frequent urination maps to urinary frequency"
    }
   },
   {
@@ -2558,9 +2558,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "MICTURITION URGENCY",
+    "llt": "URINARY URGENCY",
+    "note": "Matches LLT for MICTURITION URGENCY"
    }
   },
   {
@@ -2579,9 +2579,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "RECTAL HAEMORRHAGE",
+    "llt": "RECTAL BLEEDING",
+    "note": "Matches LLT for RECTAL HAEMORRHAGE"
    }
   },
   {
@@ -2621,9 +2621,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "MYOCARDIAL INFARCTION",
+    "llt": "MYOCARDIAL INFARCT",
+    "note": "Matches LLT for MYOCARDIAL INFARCTION"
    }
   },
   {
@@ -2642,9 +2642,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "TRANSIENT ISCHAEMIC ATTACK",
+    "llt": "TRANSIENT ISCHEMIC ATTACKS",
+    "note": "Matches LLT for TRANSIENT ISCHAEMIC ATTACK"
    }
   },
   {
@@ -2663,9 +2663,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "BRADYCARDIA",
+    "llt": "BRADYCARDIA",
+    "note": "PT term, no specific LLT listed"
    }
   },
   {
@@ -2684,9 +2684,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "TACHYCARDIA",
+    "llt": "TACHYCARDIA",
+    "note": "PT term, no specific LLT listed"
    }
   },
   {
@@ -2705,9 +2705,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "HEART RATE IRREGULAR",
+    "llt": "HEARTBEATS IRREGULAR",
+    "note": "Matches LLT for HEART RATE IRREGULAR"
    }
   },
   {
@@ -2747,9 +2747,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "HYPERTENSION",
+    "llt": "HYPERTENSION",
+    "note": "PT term, no specific LLT listed"
    }
   },
   {
@@ -2768,9 +2768,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "BLISTER",
+    "llt": "BLISTERS",
+    "note": "Matches LLT for BLISTER"
    }
   },
   {
@@ -2789,9 +2789,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "APPLICATION SITE VESICLES",
+    "llt": "APPLICATION SITE BLISTER",
+    "note": "Matches LLT for APPLICATION SITE VESICLES"
    }
   },
   {
@@ -2810,9 +2810,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "URTICARIA",
+    "llt": "WELTS",
+    "note": "Matches LLT for URTICARIA"
    }
   },
   {
@@ -2852,9 +2852,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "RASH ERYTHEMATOUS",
+    "llt": "ERYTHEMATOUS RASH",
+    "note": "Matches LLT for RASH ERYTHEMATOUS"
    }
   },
   {
@@ -2873,9 +2873,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "APPLICATION SITE IRRITATION",
+    "llt": "APPLICATION SITE BURNING",
+    "note": "Matches LLT for APPLICATION SITE IRRITATION"
    }
   },
   {
@@ -2894,9 +2894,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "APPLICATION SITE PAIN",
+    "llt": "APPLICATION SITE PAIN",
+    "note": "PT term, no specific LLT listed"
    }
   },
   {
@@ -2915,9 +2915,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "APPLICATION SITE WARMTH",
+    "llt": "APPLICATION SITE WARMTH",
+    "note": "PT term, no specific LLT listed"
    }
   },
   {
@@ -2936,9 +2936,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "BURNING SENSATION",
+    "llt": "BURNING SENSATION",
+    "note": "Direct match to PT"
    }
   },
   {
@@ -2957,9 +2957,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "PAROSMIA",
+    "llt": "PAROSMIA",
+    "note": "Smelling things wrong is parosmia"
    }
   },
   {
@@ -2978,9 +2978,9 @@
     "note": "score 97"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "POSTNASAL DRIP",
+    "llt": "POSTNASAL DRIP",
+    "note": "Direct match to PT"
    }
   },
   {
@@ -3020,9 +3020,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "HEADACHE",
+    "llt": "FRONTAL HEADACHE",
+    "note": "Specific LLT for frontal headache"
    }
   },
   {
@@ -3041,9 +3041,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "HYPERTENSION",
+    "llt": "HYPERTENSION",
+    "note": "High blood pressure is hypertension"
    }
   },
   {
@@ -3062,9 +3062,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "PNEUMONIA",
+    "llt": "PNEUMONIA",
+    "note": "Direct match to PT"
    }
   },
   {
@@ -3083,9 +3083,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Two distinct events: nausea and vomiting"
    }
   },
   {
@@ -3104,9 +3104,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Two distinct events: dizziness and fall"
    }
   },
   {
@@ -3125,9 +3125,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Two distinct events: headache and fatigue"
    }
   },
   {
@@ -3146,9 +3146,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Two distinct events: rash and itching"
    }
   },
   {
@@ -3167,9 +3167,9 @@
     "note": "score 90"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Two distinct events: cough and fever"
    }
   },
   {
@@ -3188,9 +3188,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "MALAISE",
+    "llt": "MALAISE",
+    "note": "Vague but codable general complaint"
    }
   },
   {
@@ -3209,9 +3209,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
-    "llt": "",
-    "note": "no answer: to the coder"
+    "pt": "MALAISE",
+    "llt": "MALAISE",
+    "note": "Vague but codable general complaint"
    }
   },
   {
@@ -3230,9 +3230,9 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Too vague to code to a specific term"
    }
   },
   {
@@ -3272,9 +3272,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Too vague to code to a specific term"
    }
   },
   {
@@ -3293,9 +3293,9 @@
     "note": "below threshold: to the coder"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Not a medical event"
    }
   },
   {
@@ -3314,16 +3314,16 @@
     "note": "score 86"
    },
    "autoencoder + LLM": {
-    "pt": "",
+    "pt": "QUERY",
     "llt": "",
-    "note": "no answer: to the coder"
+    "note": "Too vague"
    }
   }
  ],
  "llm_usage": {
-  "cost_usd": 0.00241065,
-  "tokens": 6855,
+  "cost_usd": 0.00833205,
+  "tokens": 39845,
   "calls": 9,
-  "errors": 8
+  "errors": 0
  }
 }

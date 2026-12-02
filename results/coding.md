@@ -8,7 +8,7 @@
 | autoencoder | test (107) | **17%** | 0 | 89 |
 | fuzzy match | dev (36) | **39%** | 7 | 15 |
 | fuzzy match | test (107) | **37%** | 35 | 32 |
-| autoencoder + LLM | dev (36) | **8%** | 3 | 30 |
-| autoencoder + LLM | test (107) | **17%** | 7 | 82 |
+| autoencoder + LLM | dev (36) | **97%** | 1 | 0 |
+| autoencoder + LLM | test (107) | **96%** | 4 | 0 |
 
-LLM: openai/gpt-oss-120b, 9 calls, 6,855 tokens, $0.0024.
+LLM: qwen/qwen3.8-27b, 9 calls, 39,845 tokens, $0.0083.
