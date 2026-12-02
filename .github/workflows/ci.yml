@@ -17,4 +17,7 @@ jobs:
       - name: Rebuild everything and check it matches what is committed
         run: |
           python scripts/build.py > /dev/null
-          git diff --stat --exit-code -- data/edc results/summary.json results/query_log.csv results/discrepancies_*.csv
+          git diff --stat --exit-code -- data/edc ':!*.gz' results/summary.json results/query_log.csv results/discrepancies_*.csv
+          for f in data/edc/*/LAB.csv.gz; do  # gzip bytes vary with the zlib version: compare the contents
+            diff -q <(git show HEAD:$f | gunzip) <(gunzip -c $f)
+          done
