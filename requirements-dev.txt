@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest==9.1.1
+ruff==0.17.5
+streamlit==1.67.0
+llm-gateway @ git+https://github.com/Tanzil-Ali-Rizvi/llm-gateway@main

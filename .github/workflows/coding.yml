@@ -1,0 +1,28 @@
+name: AE coding benchmark
+# Runs the LLM-assisted coder (gpt-oss-120b on Groq) on coding/verbatims.yaml and commits results/coding.*.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      - run: python scripts/code_ae.py
+      - name: Commit results
+        run: |
+          git config user.name "Tanzil Ali Rizvi"
+          git config user.email "tanzilali.rizvi@gmail.com"
+          git add results/coding.json results/coding.md
+          git diff --cached --quiet && exit 0
+          git commit -m "AE coding benchmark results"
+          git push

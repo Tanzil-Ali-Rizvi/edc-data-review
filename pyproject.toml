@@ -1,0 +1,18 @@
+[project]
+name = "edc-data-review"
+version = "0.1.0"
+description = "Clinical data management on the CDISC pilot study: edit checks, query management, SAE and lab reconciliation, LLM-assisted MedDRA coding and SDTM mapping."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501", "SIM108", "B023"]

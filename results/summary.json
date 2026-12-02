@@ -1,0 +1,480 @@
+{
+ "checks": {
+  "planted": 100,
+  "caught": 100,
+  "caught_by_any_check": 100,
+  "per_check": [
+   {
+    "check": "AE01",
+    "name": "AE end date before start date",
+    "planted": 6,
+    "caught": 6,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 6
+   },
+   {
+    "check": "AE02",
+    "name": "AE ongoing and end date both given, or neither",
+    "planted": 5,
+    "caught": 5,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 5
+   },
+   {
+    "check": "AE03",
+    "name": "Serious AE without a seriousness criterion",
+    "planted": 5,
+    "caught": 5,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 5
+   },
+   {
+    "check": "AE04",
+    "name": "Seriousness criterion ticked on a non-serious AE",
+    "planted": 5,
+    "caught": 5,
+    "fired_on_original_data": 33,
+    "fired_on_transfer_1": 35
+   },
+   {
+    "check": "AE05",
+    "name": "Required AE field missing",
+    "planted": 6,
+    "caught": 6,
+    "fired_on_original_data": 4,
+    "fired_on_transfer_1": 10
+   },
+   {
+    "check": "AE06",
+    "name": "Fatal AE but no death recorded",
+    "planted": 3,
+    "caught": 3,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 3
+   },
+   {
+    "check": "AE07",
+    "name": "AE starts before informed consent",
+    "planted": 0,
+    "caught": 0,
+    "fired_on_original_data": 8,
+    "fired_on_transfer_1": 8
+   },
+   {
+    "check": "AE08",
+    "name": "Possible duplicate AE",
+    "planted": 4,
+    "caught": 4,
+    "fired_on_original_data": 230,
+    "fired_on_transfer_1": 230
+   },
+   {
+    "check": "CM01",
+    "name": "Medication end date before start date",
+    "planted": 5,
+    "caught": 5,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 5
+   },
+   {
+    "check": "CM02",
+    "name": "Medication indication not reported as an AE",
+    "planted": 5,
+    "caught": 5,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 5
+   },
+   {
+    "check": "DM01",
+    "name": "Age outside the inclusion criteria",
+    "planted": 3,
+    "caught": 3,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 3
+   },
+   {
+    "check": "DT00",
+    "name": "Invalid date",
+    "planted": 4,
+    "caught": 4,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 4
+   },
+   {
+    "check": "DT01",
+    "name": "Date after the data cut",
+    "planted": 4,
+    "caught": 4,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 4
+   },
+   {
+    "check": "DT02",
+    "name": "Visit before informed consent",
+    "planted": 4,
+    "caught": 4,
+    "fired_on_original_data": 12,
+    "fired_on_transfer_1": 16
+   },
+   {
+    "check": "DT03",
+    "name": "Visits out of chronological order",
+    "planted": 4,
+    "caught": 4,
+    "fired_on_original_data": 22,
+    "fired_on_transfer_1": 30
+   },
+   {
+    "check": "DT04",
+    "name": "Visit outside the protocol window",
+    "planted": 0,
+    "caught": 0,
+    "fired_on_original_data": 179,
+    "fired_on_transfer_1": 193
+   },
+   {
+    "check": "EX01",
+    "name": "Dosing after the end-of-study date",
+    "planted": 4,
+    "caught": 4,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 4
+   },
+   {
+    "check": "LR01",
+    "name": "Lab collection date differs from the visit date",
+    "planted": 4,
+    "caught": 4,
+    "fired_on_original_data": 17,
+    "fired_on_transfer_1": 25
+   },
+   {
+    "check": "LR02",
+    "name": "Lab samples for a subject not in the EDC",
+    "planted": 3,
+    "caught": 3,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 3
+   },
+   {
+    "check": "LR03",
+    "name": "Lab samples for a visit not in the EDC",
+    "planted": 0,
+    "caught": 0,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 0
+   },
+   {
+    "check": "SR01",
+    "name": "Serious AE missing from the safety database",
+    "planted": 1,
+    "caught": 1,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 6
+   },
+   {
+    "check": "SR02",
+    "name": "SAE onset date differs between EDC and safety database",
+    "planted": 1,
+    "caught": 1,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 1
+   },
+   {
+    "check": "SR03",
+    "name": "SAE outcome differs between EDC and safety database",
+    "planted": 1,
+    "caught": 1,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 1
+   },
+   {
+    "check": "SR04",
+    "name": "Safety case with no matching AE in the EDC",
+    "planted": 1,
+    "caught": 1,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 1
+   },
+   {
+    "check": "VS01",
+    "name": "Systolic blood pressure out of range",
+    "planted": 6,
+    "caught": 6,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 6
+   },
+   {
+    "check": "VS02",
+    "name": "Diastolic blood pressure out of range",
+    "planted": 0,
+    "caught": 0,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 2
+   },
+   {
+    "check": "VS03",
+    "name": "Diastolic not below systolic",
+    "planted": 6,
+    "caught": 6,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 9
+   },
+   {
+    "check": "VS04",
+    "name": "Pulse out of range",
+    "planted": 0,
+    "caught": 0,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 0
+   },
+   {
+    "check": "VS05",
+    "name": "Temperature out of range for its unit",
+    "planted": 5,
+    "caught": 5,
+    "fired_on_original_data": 0,
+    "fired_on_transfer_1": 5
+   },
+   {
+    "check": "VS06",
+    "name": "Weight change over 10% from screening",
+    "planted": 5,
+    "caught": 5,
+    "fired_on_original_data": 13,
+    "fired_on_transfer_1": 18
+   }
+  ],
+  "missed": []
+ },
+ "queries": {
+  "queries": 643,
+  "closed": 584,
+  "open_or_answered": 59,
+  "median_days_to_close": 12.0,
+  "p90_days_to_close": 30.0,
+  "requery_rate": 0.08242612752721618,
+  "resolved_by_correction": 271,
+  "confirmed_as_correct": 313,
+  "aging": {
+   "0-14 days": 0,
+   "15-30 days": 0,
+   "31-60 days": 59,
+   "over 60 days": 0
+  },
+  "by_site": [
+   {
+    "site": "701",
+    "queries": 72,
+    "open": 22,
+    "median_days_to_close": 31.0
+   },
+   {
+    "site": "702",
+    "queries": 7,
+    "open": 0,
+    "median_days_to_close": 12.0
+   },
+   {
+    "site": "703",
+    "queries": 35,
+    "open": 0,
+    "median_days_to_close": 12.0
+   },
+   {
+    "site": "704",
+    "queries": 59,
+    "open": 19,
+    "median_days_to_close": 32.0
+   },
+   {
+    "site": "705",
+    "queries": 40,
+    "open": 0,
+    "median_days_to_close": 12.0
+   },
+   {
+    "site": "706",
+    "queries": 15,
+    "open": 0,
+    "median_days_to_close": 20.0
+   },
+   {
+    "site": "707",
+    "queries": 4,
+    "open": 0,
+    "median_days_to_close": 17.5
+   },
+   {
+    "site": "708",
+    "queries": 83,
+    "open": 0,
+    "median_days_to_close": 9.0
+   },
+   {
+    "site": "709",
+    "queries": 54,
+    "open": 0,
+    "median_days_to_close": 6.0
+   },
+   {
+    "site": "710",
+    "queries": 74,
+    "open": 0,
+    "median_days_to_close": 10.0
+   },
+   {
+    "site": "711",
+    "queries": 13,
+    "open": 0,
+    "median_days_to_close": 8.0
+   },
+   {
+    "site": "713",
+    "queries": 31,
+    "open": 11,
+    "median_days_to_close": 34.0
+   },
+   {
+    "site": "714",
+    "queries": 17,
+    "open": 4,
+    "median_days_to_close": 36.0
+   },
+   {
+    "site": "715",
+    "queries": 7,
+    "open": 0,
+    "median_days_to_close": 10.0
+   },
+   {
+    "site": "716",
+    "queries": 69,
+    "open": 1,
+    "median_days_to_close": 12.0
+   },
+   {
+    "site": "717",
+    "queries": 20,
+    "open": 2,
+    "median_days_to_close": 20.5
+   },
+   {
+    "site": "718",
+    "queries": 43,
+    "open": 0,
+    "median_days_to_close": 6.0
+   }
+  ]
+ },
+ "transfers": {
+  "transfer_1_discrepancies": 643,
+  "transfer_2_discrepancies": 538,
+  "closed_automatically": 109,
+  "planted_queries_corrected_by_sites": 80,
+  "of_which_still_firing": 0,
+  "new_in_transfer_2": 4
+ },
+ "lock_readiness": {
+  "data_cut": "2015-03-31",
+  "checks_live_since": "2015-02-16",
+  "open_queries": 50,
+  "answered_awaiting_review": 9,
+  "open_high_severity": 13,
+  "unreconciled_sae_discrepancies": 4,
+  "lab_reconciliation_discrepancies": 25,
+  "sdtm_conformance_issues_transfer_2": 0,
+  "ready_to_lock": false
+ },
+ "sdtm": {
+  "round_trip_original": {
+   "DM": {
+    "records": 306,
+    "reference_records": 306,
+    "matched": 306,
+    "only_in_mapped": 0,
+    "only_in_reference": 0,
+    "values_compared": 2448,
+    "values_differing": 0,
+    "differing_by_variable": {}
+   },
+   "AE": {
+    "records": 1191,
+    "reference_records": 1191,
+    "matched": 1191,
+    "only_in_mapped": 0,
+    "only_in_reference": 0,
+    "values_compared": 13101,
+    "values_differing": 1,
+    "differing_by_variable": {
+     "AESTDY": 1
+    }
+   },
+   "VS": {
+    "records": 29635,
+    "reference_records": 29635,
+    "matched": 29635,
+    "only_in_mapped": 0,
+    "only_in_reference": 0,
+    "values_compared": 88905,
+    "values_differing": 0,
+    "differing_by_variable": {}
+   }
+  },
+  "round_trip_transfer_1_uncleaned": {
+   "DM": {
+    "records": 306,
+    "reference_records": 306,
+    "matched": 306,
+    "only_in_mapped": 0,
+    "only_in_reference": 0,
+    "values_compared": 2448,
+    "values_differing": 7,
+    "differing_by_variable": {
+     "AGE": 3,
+     "RFXENDTC": 4
+    }
+   },
+   "AE": {
+    "records": 1195,
+    "reference_records": 1191,
+    "matched": 1191,
+    "only_in_mapped": 4,
+    "only_in_reference": 0,
+    "values_compared": 13101,
+    "values_differing": 44,
+    "differing_by_variable": {
+     "AESEV": 2,
+     "AESER": 14,
+     "AEREL": 2,
+     "AEOUT": 5,
+     "AESTDTC": 4,
+     "AEENDTC": 6,
+     "AESTDY": 5,
+     "AEENDY": 6
+    }
+   },
+   "VS": {
+    "records": 29635,
+    "reference_records": 29635,
+    "matched": 29624,
+    "only_in_mapped": 11,
+    "only_in_reference": 11,
+    "values_compared": 88872,
+    "values_differing": 56,
+    "differing_by_variable": {
+     "VSORRES": 28,
+     "VSSTRESN": 28
+    }
+   }
+  },
+  "conformance": {
+   "original": 0,
+   "transfer_1_uncleaned": 6,
+   "transfer_2_after_cleaning": 0
+  },
+  "conformance_rules_transfer_1": {
+   "SD1202 start date after end date": 6
+  }
+ }
+}

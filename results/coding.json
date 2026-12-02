@@ -1,0 +1,2504 @@
+{
+ "model": "openai/gpt-oss-120b",
+ "verbatims": 143,
+ "coders": {
+  "autoencoder": {
+   "dev": {
+    "n": 36,
+    "correct": 3,
+    "miscoded": 0,
+    "to_coder": 33,
+    "by_kind": {
+     "misspelling": {
+      "n": 4,
+      "correct": 0,
+      "miscoded": 0,
+      "to_coder": 4
+     },
+     "synonym": {
+      "n": 2,
+      "correct": 0,
+      "miscoded": 0,
+      "to_coder": 2
+     },
+     "abbreviation": {
+      "n": 5,
+      "correct": 0,
+      "miscoded": 0,
+      "to_coder": 5
+     },
+     "lay term": {
+      "n": 21,
+      "correct": 3,
+      "miscoded": 0,
+      "to_coder": 18
+     },
+     "extra detail": {
+      "n": 1,
+      "correct": 0,
+      "miscoded": 0,
+      "to_coder": 1
+     },
+     "combined events": {
+      "n": 1,
+      "correct": 0,
+      "miscoded": 0,
+      "to_coder": 1
+     },
+     "vague": {
+      "n": 2,
+      "correct": 0,
+      "miscoded": 0,
+      "to_coder": 2
+     }
+    },
+    "accuracy": 0.08333333333333333
+   },
+   "test": {
+    "n": 107,
+    "correct": 18,
+    "miscoded": 0,
+    "to_coder": 89,
+    "by_kind": {
+     "misspelling": {
+      "n": 14,
+      "correct": 1,
+      "miscoded": 0,
+      "to_coder": 13
+     },
+     "synonym": {
+      "n": 7,
+      "correct": 2,
+      "miscoded": 0,
+      "to_coder": 5
+     },
+     "abbreviation": {
+      "n": 14,
+      "correct": 1,
+      "miscoded": 0,
+      "to_coder": 13
+     },
+     "lay term": {
+      "n": 60,
+      "correct": 13,
+      "miscoded": 0,
+      "to_coder": 47
+     },
+     "extra detail": {
+      "n": 3,
+      "correct": 0,
+      "miscoded": 0,
+      "to_coder": 3
+     },
+     "combined events": {
+      "n": 4,
+      "correct": 0,
+      "miscoded": 0,
+      "to_coder": 4
+     },
+     "vague": {
+      "n": 5,
+      "correct": 1,
+      "miscoded": 0,
+      "to_coder": 4
+     }
+    },
+    "accuracy": 0.16822429906542055
+   }
+  },
+  "fuzzy match": {
+   "dev": {
+    "n": 36,
+    "correct": 14,
+    "miscoded": 7,
+    "to_coder": 15,
+    "by_kind": {
+     "misspelling": {
+      "n": 4,
+      "correct": 3,
+      "miscoded": 0,
+      "to_coder": 1
+     },
+     "synonym": {
+      "n": 2,
+      "correct": 0,
+      "miscoded": 0,
+      "to_coder": 2
+     },
+     "abbreviation": {
+      "n": 5,
+      "correct": 0,
+      "miscoded": 1,
+      "to_coder": 4
+     },
+     "lay term": {
+      "n": 21,
+      "correct": 10,
+      "miscoded": 5,
+      "to_coder": 6
+     },
+     "extra detail": {
+      "n": 1,
+      "correct": 1,
+      "miscoded": 0,
+      "to_coder": 0
+     },
+     "combined events": {
+      "n": 1,
+      "correct": 0,
+      "miscoded": 1,
+      "to_coder": 0
+     },
+     "vague": {
+      "n": 2,
+      "correct": 0,
+      "miscoded": 0,
+      "to_coder": 2
+     }
+    },
+    "accuracy": 0.3888888888888889
+   },
+   "test": {
+    "n": 107,
+    "correct": 40,
+    "miscoded": 35,
+    "to_coder": 32,
+    "by_kind": {
+     "misspelling": {
+      "n": 14,
+      "correct": 13,
+      "miscoded": 0,
+      "to_coder": 1
+     },
+     "synonym": {
+      "n": 7,
+      "correct": 4,
+      "miscoded": 1,
+      "to_coder": 2
+     },
+     "abbreviation": {
+      "n": 14,
+      "correct": 2,
+      "miscoded": 6,
+      "to_coder": 6
+     },
+     "lay term": {
+      "n": 60,
+      "correct": 18,
+      "miscoded": 20,
+      "to_coder": 22
+     },
+     "extra detail": {
+      "n": 3,
+      "correct": 2,
+      "miscoded": 1,
+      "to_coder": 0
+     },
+     "combined events": {
+      "n": 4,
+      "correct": 0,
+      "miscoded": 4,
+      "to_coder": 0
+     },
+     "vague": {
+      "n": 5,
+      "correct": 1,
+      "miscoded": 3,
+      "to_coder": 1
+     }
+    },
+    "accuracy": 0.37383177570093457
+   }
+  }
+ },
+ "items": [
+  {
+   "verbatim": "HEADACH",
+   "pt": "HEADACHE",
+   "kind": "misspelling",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "HEADACHE",
+    "llt": "HEADACHE",
+    "note": "score 93"
+   }
+  },
+  {
+   "verbatim": "DIZZYNESS",
+   "pt": "DIZZINESS",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "DIZZINESS",
+    "llt": "DIZZY",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "DIAREA",
+   "pt": "DIARRHOEA",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "DIARRHOEA",
+    "llt": "DIARRHEA",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "DIARRHEA",
+   "pt": "DIARRHOEA",
+   "kind": "synonym",
+   "split": "test",
+   "autoencoder": {
+    "pt": "DIARRHOEA",
+    "llt": "DIARRHEA",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "DIARRHOEA",
+    "llt": "DIARRHEA",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "NAUSEOUS",
+   "pt": "NAUSEA",
+   "kind": "synonym",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "NAUSA",
+   "pt": "NAUSEA",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "NAUSEA",
+    "llt": "NAUSEA",
+    "note": "score 91"
+   }
+  },
+  {
+   "verbatim": "VOMMITING",
+   "pt": "VOMITING",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "VOMITING",
+    "llt": "VOMITING",
+    "note": "score 94"
+   }
+  },
+  {
+   "verbatim": "PRURITIS",
+   "pt": "PRURITUS",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "PRURITUS",
+    "llt": "PRURITIS",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "PRURITUS",
+    "llt": "PRURITIS",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "ERYTHMA AT PATCH SITE",
+   "pt": "APPLICATION SITE ERYTHEMA",
+   "kind": "misspelling",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "SYNCOPY",
+   "pt": "SYNCOPE",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "SYNCOPE",
+    "llt": "SYNCOPE",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "INSOMINA",
+   "pt": "INSOMNIA",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "INSOMNIA",
+    "llt": "INSOMNIA",
+    "note": "score 88"
+   }
+  },
+  {
+   "verbatim": "FATIGE",
+   "pt": "FATIGUE",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "FATIGUE",
+    "llt": "FATIGUE",
+    "note": "score 92"
+   }
+  },
+  {
+   "verbatim": "NASOPHARYNGITUS",
+   "pt": "NASOPHARYNGITIS",
+   "kind": "misspelling",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "NASOPHARYNGITIS",
+    "llt": "NASOPHARYNGITIS",
+    "note": "score 93"
+   }
+  },
+  {
+   "verbatim": "HYPERTENTION",
+   "pt": "HYPERTENSION",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "HYPERTENSION",
+    "llt": "HYPERTENSION",
+    "note": "score 92"
+   }
+  },
+  {
+   "verbatim": "ATRIAL FIBRILATION",
+   "pt": "ATRIAL FIBRILLATION",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ATRIAL FIBRILLATION",
+    "llt": "ATRIAL FIBRILLATION",
+    "note": "score 97"
+   }
+  },
+  {
+   "verbatim": "CONTUSSION LEFT ARM",
+   "pt": "CONTUSION",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "ANXEITY",
+   "pt": "ANXIETY",
+   "kind": "misspelling",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ANXIETY",
+    "llt": "ANXIETY",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "URTICARA",
+   "pt": "URTICARIA",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "URTICARIA",
+    "llt": "URTICARIA",
+    "note": "score 94"
+   }
+  },
+  {
+   "verbatim": "PALPITATONS",
+   "pt": "PALPITATIONS",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "PALPITATIONS",
+    "llt": "PALPITATIONS",
+    "note": "score 96"
+   }
+  },
+  {
+   "verbatim": "CONJUNCTIVITUS",
+   "pt": "CONJUNCTIVITIS",
+   "kind": "misspelling",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "CONJUNCTIVITIS",
+    "llt": "CONJUNCTIVITIS",
+    "note": "score 93"
+   }
+  },
+  {
+   "verbatim": "UTI",
+   "pt": "URINARY TRACT INFECTION",
+   "kind": "abbreviation",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "URI",
+   "pt": "UPPER RESPIRATORY TRACT INFECTION",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BLOOD URINE PRESENT",
+    "llt": "BLOOD IN URINE",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "HTN",
+   "pt": "HYPERTENSION",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "CHEST DISCOMFORT",
+    "llt": "CHEST TIGHTNESS",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "AFIB",
+   "pt": "ATRIAL FIBRILLATION",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "A-FIB WITH RVR",
+   "pt": "ATRIAL FIBRILLATION",
+   "kind": "abbreviation",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "PARTIAL SEIZURES WITH SECONDARY GENERALISATION",
+    "llt": "PARTIAL SEIZURES WITH SECONDARY GENERALISATION",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "MI",
+   "pt": "MYOCARDIAL INFARCTION",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ABDOMINAL PAIN",
+    "llt": "ABDOMINAL CRAMPS",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "TIA",
+   "pt": "TRANSIENT ISCHAEMIC ATTACK",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "COMPLEX PARTIAL SEIZURES",
+    "llt": "COMPLEX PARTIAL SEIZURES",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "SOB",
+   "pt": "DYSPNOEA",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "LBP",
+   "pt": "BACK PAIN",
+   "kind": "abbreviation",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "BPH",
+   "pt": "BENIGN PROSTATIC HYPERPLASIA",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "PVCS ON ECG",
+   "pt": "VENTRICULAR EXTRASYSTOLES",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "PACS",
+   "pt": "SUPRAVENTRICULAR EXTRASYSTOLES",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "RBBB",
+   "pt": "BUNDLE BRANCH BLOCK RIGHT",
+   "kind": "abbreviation",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "2ND DEGREE AV BLOCK",
+   "pt": "ATRIOVENTRICULAR BLOCK SECOND DEGREE",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ATRIOVENTRICULAR BLOCK FIRST DEGREE",
+    "llt": "ATRIOVENTRICULAR BLOCK FIRST DEGREE",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "ST DEPRESSION ON ECG",
+   "pt": "ELECTROCARDIOGRAM ST SEGMENT DEPRESSION",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ELECTROCARDIOGRAM ST SEGMENT DEPRESSION",
+    "llt": "ELECTROCARDIOGRAM ST SEGMENT DEPRESSION",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "T WAVE INVERSION",
+   "pt": "ELECTROCARDIOGRAM T WAVE INVERSION",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "ELECTROCARDIOGRAM T WAVE INVERSION",
+    "llt": "T WAVE INVERSION",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "ELECTROCARDIOGRAM T WAVE INVERSION",
+    "llt": "T WAVE INVERSION",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "WPW",
+   "pt": "WOLFF-PARKINSON-WHITE SYNDROME",
+   "kind": "abbreviation",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "ELEVATED CPK",
+   "pt": "BLOOD CREATINE PHOSPHOKINASE INCREASED",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "HIGH WBC",
+   "pt": "WHITE BLOOD CELL COUNT INCREASED",
+   "kind": "abbreviation",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BLOOD CHOLESTEROL INCREASED",
+    "llt": "HIGH CHOLESTEROL",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "INCREASED BLOOD SUGAR",
+   "pt": "BLOOD GLUCOSE INCREASED",
+   "kind": "synonym",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BLOOD ALKALINE PHOSPHATASE INCREASED",
+    "llt": "BLOOD ALKALINE PHOSPHATASE INCREASED",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "ITCHING AT PATCH SITE",
+   "pt": "APPLICATION SITE PRURITUS",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "PRURITUS",
+    "llt": "ITCH",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "ITCHY SKIN ALL OVER",
+   "pt": "PRURITUS GENERALISED",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "PRURITUS",
+    "llt": "ITCH",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "REDNESS WHERE PATCH WAS APPLIED",
+   "pt": "APPLICATION SITE ERYTHEMA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ERYTHEMA",
+    "llt": "REDNESS",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "SKIN REDNESS",
+   "pt": "ERYTHEMA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ERYTHEMA",
+    "llt": "REDNESS",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "THROWING UP",
+   "pt": "VOMITING",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "UPSET STOMACH",
+   "pt": "DYSPEPSIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "STOMACH DISCOMFORT",
+    "llt": "STOMACH UPSET",
+    "note": "score 95"
+   }
+  },
+  {
+   "verbatim": "HEARTBURN",
+   "pt": "DYSPEPSIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "DYSPEPSIA",
+    "llt": "HEARTBURN",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "DYSPEPSIA",
+    "llt": "HEARTBURN",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "LOOSE STOOLS",
+   "pt": "DIARRHOEA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "DIARRHOEA",
+    "llt": "LOOSE STOOLS",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "DIARRHOEA",
+    "llt": "LOOSE STOOLS",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "PASSING GAS",
+   "pt": "FLATULENCE",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "FLATULENCE",
+    "llt": "GAS",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "STOMACH ACHE",
+   "pt": "ABDOMINAL PAIN",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "STOMACH DISCOMFORT",
+    "llt": "STOMACH DISCOMFORT",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "COMMON COLD",
+   "pt": "NASOPHARYNGITIS",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "NASOPHARYNGITIS",
+    "llt": "COMMON COLD",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "NASOPHARYNGITIS",
+    "llt": "COMMON COLD",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "HEAD COLD",
+   "pt": "NASOPHARYNGITIS",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "NASOPHARYNGITIS",
+    "llt": "HEAD COLD",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "NASOPHARYNGITIS",
+    "llt": "HEAD COLD",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "THE FLU",
+   "pt": "INFLUENZA",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "INFLUENZA",
+    "llt": "FLU",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "STUFFY NOSE",
+   "pt": "NASAL CONGESTION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "RUNNY NOSE",
+   "pt": "RHINORRHOEA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "RHINORRHOEA",
+    "llt": "RUNNY NOSE",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "RHINORRHOEA",
+    "llt": "RUNNY NOSE",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "SORE THROAT",
+   "pt": "PHARYNGOLARYNGEAL PAIN",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "PHARYNGOLARYNGEAL PAIN",
+    "llt": "SORE THROAT",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "PHARYNGOLARYNGEAL PAIN",
+    "llt": "SORE THROAT",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "NOSE BLEED",
+   "pt": "EPISTAXIS",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "EPISTAXIS",
+    "llt": "NOSE BLEED",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "EPISTAXIS",
+    "llt": "NOSE BLEED",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "SHORT OF BREATH ON EXERTION",
+   "pt": "DYSPNOEA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BIOPSY PROSTATE",
+    "llt": "BIOPSY OF PROSTATE",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "FAINTED",
+   "pt": "SYNCOPE",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "PASSED OUT IN BATHROOM",
+   "pt": "SYNCOPE",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BLOOD URINE PRESENT",
+    "llt": "BLOOD IN URINE",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "FELL AT HOME",
+   "pt": "FALL",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "BRUISE ON LEFT LEG",
+   "pt": "CONTUSION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "CONTUSION",
+    "llt": "BRUISE",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "SKIN TEAR",
+   "pt": "SKIN LACERATION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "SKIN LACERATION",
+    "llt": "SKIN TEAR",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "SKIN LACERATION",
+    "llt": "SKIN TEAR",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "SCRAPE ON KNEE",
+   "pt": "EXCORIATION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ARTHRALGIA",
+    "llt": "KNEE PAIN",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "BROKEN HIP",
+   "pt": "HIP FRACTURE",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "SLEEPY",
+   "pt": "SOMNOLENCE",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "DROWSINESS",
+   "pt": "SOMNOLENCE",
+   "kind": "synonym",
+   "split": "test",
+   "autoencoder": {
+    "pt": "SOMNOLENCE",
+    "llt": "DROWSINESS",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "SOMNOLENCE",
+    "llt": "DROWSINESS",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "TROUBLE SLEEPING",
+   "pt": "INSOMNIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "CAN'T FALL ASLEEP",
+   "pt": "INSOMNIA",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "FALL",
+    "llt": "FALL",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "TIREDNESS",
+   "pt": "FATIGUE",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "FATIGUE",
+    "llt": "TIREDNESS",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "FATIGUE",
+    "llt": "TIREDNESS",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "WEAKNESS",
+   "pt": "ASTHENIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "ASTHENIA",
+    "llt": "WEAKNESS",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "ASTHENIA",
+    "llt": "WEAKNESS",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "MUSCLE WEAKNESS IN LEGS",
+   "pt": "MUSCULAR WEAKNESS",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ASTHENIA",
+    "llt": "WEAKNESS",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "MUSCLE CRAMPS",
+   "pt": "MUSCLE SPASMS",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "MUSCLE SPASMS",
+    "llt": "CRAMP",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "JOINT PAIN",
+   "pt": "ARTHRALGIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ARTHRALGIA",
+    "llt": "GENERALIZED JOINT PAIN",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "SORE KNEES",
+   "pt": "ARTHRALGIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "PAIN IN RIGHT SHOULDER",
+   "pt": "SHOULDER PAIN",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "PAIN",
+    "llt": "PAIN",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "SIDE PAIN",
+   "pt": "FLANK PAIN",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "PAIN",
+    "llt": "PAIN",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "SWOLLEN ANKLES",
+   "pt": "OEDEMA PERIPHERAL",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "LEG SWELLING",
+   "pt": "OEDEMA PERIPHERAL",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "SWELLING",
+    "llt": "SWELLING",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "SWELLING AT PATCH SITE",
+   "pt": "APPLICATION SITE SWELLING",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "SWELLING",
+    "llt": "SWELLING",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "SWEATING A LOT",
+   "pt": "HYPERHIDROSIS",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "HYPERHIDROSIS",
+    "llt": "SWEATING",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "EXCESSIVE SWEATING",
+   "pt": "HYPERHIDROSIS",
+   "kind": "synonym",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "HYPERHIDROSIS",
+    "llt": "SWEATING",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "SWEATY UNDER THE PATCH",
+   "pt": "APPLICATION SITE PERSPIRATION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "CLAMMY",
+   "pt": "COLD SWEAT",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "SHIVERING",
+   "pt": "CHILLS",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "FEVER",
+   "pt": "PYREXIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "PYREXIA",
+    "llt": "FEVER",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "PYREXIA",
+    "llt": "FEVER",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "RAISED TEMPERATURE",
+   "pt": "PYREXIA",
+   "kind": "synonym",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "DROOLING",
+   "pt": "SALIVARY HYPERSECRETION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "INCREASED SALIVA",
+   "pt": "SALIVARY HYPERSECRETION",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "SALIVARY HYPERSECRETION",
+    "llt": "INCREASED SALIVATION",
+    "note": "score 89"
+   }
+  },
+  {
+   "verbatim": "NOT HUNGRY",
+   "pt": "DECREASED APPETITE",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "EATING MORE THAN USUAL",
+   "pt": "INCREASED APPETITE",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "LOST WEIGHT",
+   "pt": "WEIGHT DECREASED",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "WEIGHT DECREASED",
+    "llt": "WEIGHT LOSS",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "CONFUSED",
+   "pt": "CONFUSIONAL STATE",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "DISORIENTED",
+   "pt": "DISORIENTATION",
+   "kind": "synonym",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "RESTLESS AND AGITATED",
+   "pt": "AGITATION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "FEELING DOWN",
+   "pt": "DEPRESSED MOOD",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "FEELING ABNORMAL",
+    "llt": "FOGGY FEELING IN HEAD",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "NERVOUSNESS",
+   "pt": "ANXIETY",
+   "kind": "synonym",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "CRANKY",
+   "pt": "IRRITABILITY",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "UNSTEADY ON FEET",
+   "pt": "BALANCE DISORDER",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "ROOM SPINNING",
+   "pt": "VERTIGO",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "LIGHTHEADED",
+   "pt": "DIZZINESS",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "DIZZINESS",
+    "llt": "LIGHT-HEADED",
+    "note": "score 96"
+   }
+  },
+  {
+   "verbatim": "BLURRY VISION",
+   "pt": "VISION BLURRED",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "VISION BLURRED",
+    "llt": "BLURRED VISION",
+    "note": "score 89"
+   }
+  },
+  {
+   "verbatim": "PINK EYE",
+   "pt": "CONJUNCTIVITIS",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "EYE LASER SURGERY",
+    "llt": "EYE LASER SURGERY",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "EAR INFECTION LEFT",
+   "pt": "EAR INFECTION",
+   "kind": "extra detail",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "EAR INFECTION",
+    "llt": "EAR INFECTION",
+    "note": "score 95"
+   }
+  },
+  {
+   "verbatim": "BLADDER INFECTION",
+   "pt": "CYSTITIS",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "CYSTITIS",
+    "llt": "BLADDER INFECTION",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "CYSTITIS",
+    "llt": "BLADDER INFECTION",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "FREQUENT URINATION",
+   "pt": "POLLAKIURIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "URGENT NEED TO URINATE",
+   "pt": "MICTURITION URGENCY",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "BLOOD IN STOOL FROM RECTUM",
+   "pt": "RECTAL HAEMORRHAGE",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BLOOD URINE PRESENT",
+    "llt": "BLOOD IN URINE",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "CHEST TIGHTNESS",
+   "pt": "CHEST DISCOMFORT",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "CHEST DISCOMFORT",
+    "llt": "CHEST TIGHTNESS",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "CHEST DISCOMFORT",
+    "llt": "CHEST TIGHTNESS",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "HEART ATTACK",
+   "pt": "MYOCARDIAL INFARCTION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "CARDIAC FAILURE CONGESTIVE",
+    "llt": "CONGESTIVE HEART FAILURE",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "MINI STROKE",
+   "pt": "TRANSIENT ISCHAEMIC ATTACK",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "SLOW HEART RATE",
+   "pt": "BRADYCARDIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "CARDIAC FAILURE CONGESTIVE",
+    "llt": "CONGESTIVE HEART FAILURE",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "FAST HEARTBEAT",
+   "pt": "TACHYCARDIA",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "IRREGULAR PULSE",
+   "pt": "HEART RATE IRREGULAR",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "LOW BLOOD PRESSURE",
+   "pt": "HYPOTENSION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "HYPOTENSION",
+    "llt": "LOW BLOOD PRESSURE",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "HYPOTENSION",
+    "llt": "LOW BLOOD PRESSURE",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "HIGH BLOOD PRESSURE",
+   "pt": "HYPERTENSION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BLOOD ALKALINE PHOSPHATASE INCREASED",
+    "llt": "BLOOD ALKALINE PHOSPHATASE INCREASED",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "BLISTERS ON SKIN",
+   "pt": "BLISTER",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BLISTER",
+    "llt": "BLISTER",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "BLISTERS UNDER THE PATCH",
+   "pt": "APPLICATION SITE VESICLES",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BLISTER",
+    "llt": "BLISTER",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "HIVES",
+   "pt": "URTICARIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "ITCHY RASH",
+   "pt": "RASH PRURITIC",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "RASH PRURITIC",
+    "llt": "ITCHY RASH",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "RASH PRURITIC",
+    "llt": "ITCHY RASH",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "RED BLOTCHY RASH",
+   "pt": "RASH ERYTHEMATOUS",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "RASH",
+    "llt": "RASH",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "SKIN IRRITATION FROM PATCH",
+   "pt": "APPLICATION SITE IRRITATION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "SKIN IRRITATION",
+    "llt": "SKIN IRRITATION",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "PAIN WHERE PATCH APPLIED",
+   "pt": "APPLICATION SITE PAIN",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "PAIN",
+    "llt": "PAIN",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "PATCH SITE FEELS WARM",
+   "pt": "APPLICATION SITE WARMTH",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "BURNING FEELING ON SKIN",
+   "pt": "BURNING SENSATION",
+   "kind": "lay term",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "ANXIETY",
+    "llt": "FEELING ANXIOUS",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "SMELLS THINGS WRONG",
+   "pt": "PAROSMIA",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "POST NASAL DRIP",
+   "pt": "POSTNASAL DRIP",
+   "kind": "synonym",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "POSTNASAL DRIP",
+    "llt": "POSTNASAL DRIP",
+    "note": "score 97"
+   }
+  },
+  {
+   "verbatim": "CHEST COLD",
+   "pt": "LOWER RESPIRATORY TRACT INFECTION",
+   "kind": "lay term",
+   "split": "test",
+   "autoencoder": {
+    "pt": "LOWER RESPIRATORY TRACT INFECTION",
+    "llt": "CHEST COLD",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "LOWER RESPIRATORY TRACT INFECTION",
+    "llt": "CHEST COLD",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "MILD HEADACHE, FRONTAL, INTERMITTENT",
+   "pt": "HEADACHE",
+   "kind": "extra detail",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "HEADACHE",
+    "llt": "HEADACHE",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "WORSENING OF HIGH BLOOD PRESSURE",
+   "pt": "HYPERTENSION",
+   "kind": "extra detail",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BIOPSY PROSTATE",
+    "llt": "BIOPSY OF PROSTATE",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "PNEUMONIA RIGHT LOWER LOBE",
+   "pt": "PNEUMONIA",
+   "kind": "extra detail",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "PNEUMONIA",
+    "llt": "PNEUMONIA",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "NAUSEA AND VOMITING",
+   "pt": "QUERY",
+   "kind": "combined events",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "NAUSEA",
+    "llt": "NAUSEA",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "DIZZINESS AND FALL",
+   "pt": "QUERY",
+   "kind": "combined events",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "DIZZINESS",
+    "llt": "DIZZINESS",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "HEADACHE, FATIGUE",
+   "pt": "QUERY",
+   "kind": "combined events",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "FATIGUE",
+    "llt": "FATIGUE",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "RASH AND ITCHING ON ARMS",
+   "pt": "QUERY",
+   "kind": "combined events",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "PRURITUS",
+    "llt": "ITCH",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "COUGH WITH FEVER",
+   "pt": "QUERY",
+   "kind": "combined events",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "COUGH",
+    "llt": "COUGH",
+    "note": "score 90"
+   }
+  },
+  {
+   "verbatim": "FELT UNWELL",
+   "pt": "MALAISE",
+   "kind": "vague",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "NOT FEELING RIGHT",
+   "pt": "MALAISE",
+   "kind": "vague",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "BUNDLE BRANCH BLOCK RIGHT",
+    "llt": "INCOMPLETE RIGHT BUNDLE BRANCH BLOCK",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "PROBLEM WITH SKIN",
+   "pt": "QUERY",
+   "kind": "vague",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "PARTIAL SEIZURES WITH SECONDARY GENERALISATION",
+    "llt": "PARTIAL SEIZURES WITH SECONDARY GENERALISATION",
+    "note": "score 86"
+   }
+  },
+  {
+   "verbatim": "PAIN",
+   "pt": "PAIN",
+   "kind": "vague",
+   "split": "test",
+   "autoencoder": {
+    "pt": "PAIN",
+    "llt": "STINGING",
+    "note": ""
+   },
+   "fuzzy match": {
+    "pt": "PAIN",
+    "llt": "STINGING",
+    "note": ""
+   }
+  },
+  {
+   "verbatim": "STOMACH ISSUES",
+   "pt": "QUERY",
+   "kind": "vague",
+   "split": "dev",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "SEE NOTE",
+   "pt": "QUERY",
+   "kind": "vague",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "",
+    "llt": "",
+    "note": "below threshold: to the coder"
+   }
+  },
+  {
+   "verbatim": "ABNORMAL LAB",
+   "pt": "QUERY",
+   "kind": "vague",
+   "split": "test",
+   "autoencoder": {
+    "pt": "",
+    "llt": "",
+    "note": "no exact match: to the coder"
+   },
+   "fuzzy match": {
+    "pt": "COORDINATION ABNORMAL",
+    "llt": "COORDINATION ABNORMAL",
+    "note": "score 86"
+   }
+  }
+ ]
+}

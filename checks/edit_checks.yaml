@@ -1,0 +1,265 @@
+# Data Validation Specification (DVS): the programmed edit checks run on every EDC data transfer.
+#
+# Each check is a DuckDB SQL query over the EDC export (one table per CRF). Every row it returns is a discrepancy and
+# becomes a query to the site. The query must return: subject, recid, field, value, and may return `detail` (shown
+# in the query text). Date fields are also available parsed: <FIELD>_ISO (ISO 8601, possibly partial), <FIELD>_DT
+# (a DATE, only when the date is complete and valid) and <FIELD>_BAD (true when something was typed that is not a
+# valid date). The data cut date is available as the macro cut_date().
+#
+# Query texts follow the usual rule for site queries: say what is inconsistent and ask the site to verify or correct;
+# never suggest the "right" answer (no leading queries).
+
+checks:
+  # ---------------------------------------------------------------- dates
+  - id: DT00
+    name: Invalid date
+    form: ALL
+    type: univariate
+    severity: high
+    query: "{field} '{value}' is not a valid date. Please correct."
+    sql: |
+      SELECT subject, recid, field, value, '' AS detail FROM invalid_dates
+
+  - id: DT01
+    name: Date after the data cut
+    form: ALL
+    type: univariate
+    severity: high
+    query: "{field} {value} is after the data cut date ({detail}). Please verify the year."
+    sql: |
+      SELECT subject, recid, field, value, CAST(cut_date() AS VARCHAR) AS detail FROM all_dates
+      WHERE dt > cut_date()
+
+  - id: DT02
+    name: Visit before informed consent
+    form: SV
+    type: cross-form
+    severity: high
+    query: "Visit date {value} ({detail}) is before the informed consent date. Please verify the visit date and the consent date."
+    sql: |
+      SELECT s.SUBJECT AS subject, s.RECID AS recid, 'VISDAT' AS field, s.VISDAT AS value,
+             s.VISIT || ', consent ' || d.ICDAT AS detail
+      FROM SV s JOIN DM d USING (SUBJECT)
+      WHERE s.VISDAT_DT < d.ICDAT_DT
+
+  - id: DT03
+    name: Visits out of chronological order
+    form: SV
+    type: within-form
+    severity: medium
+    query: "{detail} Please verify the visit dates."
+    sql: |
+      WITH v AS (
+        SELECT *, LAG(VISDAT_DT) OVER (PARTITION BY SUBJECT ORDER BY VISITNUM) AS prev_dt,
+                  LAG(VISIT) OVER (PARTITION BY SUBJECT ORDER BY VISITNUM) AS prev_visit
+        FROM SV WHERE VISITNUM < 100)
+      SELECT SUBJECT, RECID, 'VISDAT', VISDAT,
+             VISIT || ' (' || VISDAT || ') is dated before ' || prev_visit || ' (' || CAST(prev_dt AS VARCHAR) || ').'
+      FROM v WHERE VISDAT_DT < prev_dt
+
+  - id: DT04
+    name: Visit outside the protocol window
+    form: SV
+    type: cross-form
+    severity: low
+    query: "{detail} Please confirm the visit date; if correct, a protocol deviation may need to be recorded."
+    sql: |
+      WITH base AS (SELECT SUBJECT, VISDAT_DT AS d1 FROM SV WHERE VISIT = 'BASELINE')
+      SELECT s.SUBJECT, s.RECID, 'VISDAT', s.VISDAT,
+             s.VISIT || ' is on study day ' || CAST(date_diff('day', b.d1, s.VISDAT_DT) + 1 AS VARCHAR)
+             || ' (planned day ' || CAST(w.planned_day AS VARCHAR) || ' ± ' || CAST(w.window AS VARCHAR) || ').'
+      FROM SV s JOIN base b USING (SUBJECT) JOIN visit_windows w USING (VISIT)
+      WHERE abs(date_diff('day', b.d1, s.VISDAT_DT) + 1 - w.planned_day) > w.window
+
+  # ---------------------------------------------------------------- vital signs (unit-aware ranges)
+  - id: VS01
+    name: Systolic blood pressure out of range
+    form: VS
+    type: univariate
+    severity: high
+    query: "Systolic BP {value} mmHg ({detail}) is outside the expected range of 60–250 mmHg. Please verify."
+    sql: |
+      SELECT SUBJECT, RECID, 'SYSBP', CAST(SYSBP AS VARCHAR), VISIT || ', ' || VSTPT FROM VS
+      WHERE SYSBP NOT BETWEEN 60 AND 250
+
+  - id: VS02
+    name: Diastolic blood pressure out of range
+    form: VS
+    type: univariate
+    severity: high
+    query: "Diastolic BP {value} mmHg ({detail}) is outside the expected range of 30–150 mmHg. Please verify."
+    sql: |
+      SELECT SUBJECT, RECID, 'DIABP', CAST(DIABP AS VARCHAR), VISIT || ', ' || VSTPT FROM VS
+      WHERE DIABP NOT BETWEEN 30 AND 150
+
+  - id: VS03
+    name: Diastolic not below systolic
+    form: VS
+    type: within-form
+    severity: high
+    query: "Diastolic BP ({detail}) is not lower than systolic BP {value}. Please verify both values."
+    sql: |
+      SELECT SUBJECT, RECID, 'SYSBP', CAST(SYSBP AS VARCHAR), CAST(DIABP AS VARCHAR) || ' at ' || VISIT FROM VS
+      WHERE DIABP >= SYSBP
+
+  - id: VS04
+    name: Pulse out of range
+    form: VS
+    type: univariate
+    severity: medium
+    query: "Pulse {value} beats/min ({detail}) is outside the expected range of 30–180. Please verify."
+    sql: |
+      SELECT SUBJECT, RECID, 'PULSE', CAST(PULSE AS VARCHAR), VISIT || ', ' || VSTPT FROM VS
+      WHERE PULSE NOT BETWEEN 30 AND 180
+
+  - id: VS05
+    name: Temperature out of range for its unit
+    form: VS
+    type: univariate
+    severity: high
+    query: "Temperature {value} {detail} is outside the expected range for that unit. Please verify the value and the unit."
+    sql: |
+      SELECT SUBJECT, RECID, 'TEMP', CAST(TEMP AS VARCHAR), TEMPU || ' at ' || VISIT FROM VS
+      WHERE (TEMPU = 'F' AND TEMP NOT BETWEEN 93 AND 108) OR (TEMPU = 'C' AND TEMP NOT BETWEEN 34 AND 42)
+
+  - id: VS06
+    name: Weight change over 10% from screening
+    form: VS
+    type: cross-visit
+    severity: medium
+    query: "Weight {value} ({detail}) differs by more than 10% from the screening weight. Please verify the value and the unit."
+    sql: |
+      WITH kg AS (SELECT *, CASE WHEN WEIGHTU = 'LB' THEN WEIGHT / 2.2046 ELSE WEIGHT END AS w FROM VS WHERE WEIGHT IS NOT NULL),
+           s AS (SELECT SUBJECT, first(w ORDER BY VISITNUM) AS w0, first(WEIGHT ORDER BY VISITNUM) AS raw0,
+                        first(WEIGHTU ORDER BY VISITNUM) AS u0 FROM kg GROUP BY SUBJECT)
+      SELECT k.SUBJECT, k.RECID, 'WEIGHT', CAST(k.WEIGHT AS VARCHAR) || ' ' || k.WEIGHTU,
+             k.VISIT || '; screening ' || CAST(s.raw0 AS VARCHAR) || ' ' || s.u0
+      FROM kg k JOIN s USING (SUBJECT)
+      WHERE abs(k.w - s.w0) / s.w0 > 0.10
+
+  # ---------------------------------------------------------------- adverse events
+  - id: AE01
+    name: AE end date before start date
+    form: AE
+    type: within-form
+    severity: high
+    query: "AE '{detail}': end date {value} is before the start date. Please verify both dates."
+    sql: |
+      SELECT SUBJECT, RECID, 'AEENDAT', AEENDAT, AETERM FROM AE WHERE AEENDAT_DT < AESTDAT_DT
+
+  - id: AE02
+    name: AE ongoing and end date both given, or neither
+    form: AE
+    type: within-form
+    severity: medium
+    query: "AE {detail}. Please verify."
+    sql: |
+      SELECT SUBJECT, RECID, 'AEONGO', AEONGO, '''' || AETERM || '''' ||
+             CASE WHEN AEONGO = 'Y' THEN ' is ticked as ongoing but has an end date (' || AEENDAT || ')'
+                  ELSE ' is not ongoing but has no end date' END FROM AE
+      WHERE (AEONGO = 'Y' AND AEENDAT <> '') OR (AEONGO = 'N' AND AEENDAT = '' AND AEOUT NOT IN ('FATAL'))
+
+  - id: AE03
+    name: Serious AE without a seriousness criterion
+    form: AE
+    type: within-form
+    severity: high
+    query: "AE '{detail}' is marked serious but no seriousness criterion is ticked. Please verify."
+    sql: |
+      SELECT SUBJECT, RECID, 'AESER', AESER, AETERM FROM AE
+      WHERE AESER = 'Y' AND 'Y' NOT IN (AESDTH, AESLIFE, AESHOSP, AESDISAB, AESCONG, AESMIE)
+
+  - id: AE04
+    name: Seriousness criterion ticked on a non-serious AE
+    form: AE
+    type: within-form
+    severity: high
+    query: "AE '{detail}' has a seriousness criterion ticked but is marked not serious. Please verify."
+    sql: |
+      SELECT SUBJECT, RECID, 'AESER', AESER, AETERM FROM AE
+      WHERE AESER = 'N' AND 'Y' IN (AESDTH, AESLIFE, AESHOSP, AESDISAB, AESCONG, AESMIE)
+
+  - id: AE05
+    name: Required AE field missing
+    form: AE
+    type: univariate
+    severity: high
+    query: "AE '{detail}': {field} is missing. Please complete."
+    sql: |
+      SELECT SUBJECT, RECID, f AS field, '' AS value, AETERM FROM (
+        SELECT *, UNNEST(['AETERM', 'AESTDAT', 'AESEV', 'AESER', 'AEREL', 'AEOUT']) AS f,
+               UNNEST([AETERM, AESTDAT, AESEV, AESER, AEREL, AEOUT]) AS v FROM AE)
+      WHERE v IS NULL OR v = ''
+
+  - id: AE06
+    name: Fatal AE but no death recorded
+    form: AE
+    type: cross-form
+    severity: high
+    query: "AE '{detail}' has outcome FATAL but no death date is recorded on the End of Study form. Please verify."
+    sql: |
+      SELECT a.SUBJECT, a.RECID, 'AEOUT', a.AEOUT, a.AETERM FROM AE a LEFT JOIN DS d USING (SUBJECT)
+      WHERE a.AEOUT = 'FATAL' AND coalesce(d.DTHDAT, '') = ''
+
+  - id: AE07
+    name: AE starts before informed consent
+    form: AE
+    type: cross-form
+    severity: medium
+    query: "AE '{detail}' starts {value}, before informed consent. Events before consent belong in medical history. Please verify."
+    sql: |
+      SELECT a.SUBJECT, a.RECID, 'AESTDAT', a.AESTDAT, a.AETERM FROM AE a JOIN DM d USING (SUBJECT)
+      WHERE a.AESTDAT_DT < d.ICDAT_DT
+
+  - id: AE08
+    name: Possible duplicate AE
+    form: AE
+    type: within-form
+    severity: medium
+    query: "AE '{detail}' appears more than once with the same start date, end date and severity. Please verify whether this is a duplicate entry."
+    sql: |
+      SELECT SUBJECT, RECID, 'AETERM', AETERM, AETERM FROM (
+        SELECT *, ROW_NUMBER() OVER (PARTITION BY SUBJECT, upper(AETERM), AESTDAT, AEENDAT, AESEV ORDER BY AELINE) AS n FROM AE)
+      WHERE n > 1
+
+  # ---------------------------------------------------------------- concomitant medications
+  - id: CM01
+    name: Medication end date before start date
+    form: CM
+    type: within-form
+    severity: medium
+    query: "Medication '{detail}': end date {value} is before the start date. Please verify both dates."
+    sql: |
+      SELECT SUBJECT, RECID, 'CMENDAT', CMENDAT, CMTRT FROM CM WHERE CMENDAT_DT < CMSTDAT_DT
+
+  - id: CM02
+    name: Medication indication not reported as an AE
+    form: CM
+    type: cross-form
+    severity: medium
+    query: "Medication '{detail}' was given for '{value}', but no matching adverse event or medical history is recorded. Please verify the indication or report the event."
+    sql: |
+      SELECT c.SUBJECT, c.RECID, 'CMINDC', c.CMINDC, c.CMTRT FROM CM c
+      WHERE c.CMINDC <> '' AND c.CMINDC NOT IN ('PROPHYLAXIS OR NON-THERAPEUTIC USE', 'PRIMARY STUDY CONDITION')
+        AND NOT EXISTS (SELECT 1 FROM AE a WHERE a.SUBJECT = c.SUBJECT AND upper(a.AETERM) LIKE '%' || upper(c.CMINDC) || '%')
+        AND NOT EXISTS (SELECT 1 FROM MH m WHERE m.SUBJECT = c.SUBJECT AND upper(m.MHTERM) LIKE '%' || upper(c.CMINDC) || '%')
+
+  # ---------------------------------------------------------------- study drug, disposition, demographics
+  - id: EX01
+    name: Dosing after the end-of-study date
+    form: EX
+    type: cross-form
+    severity: high
+    query: "Study patch application ends {value}, after the end-of-study date {detail}. Please verify."
+    sql: |
+      SELECT e.SUBJECT, e.RECID, 'EXENDAT', e.EXENDAT, d.DSSTDAT FROM EX e JOIN DS d USING (SUBJECT)
+      WHERE e.EXENDAT_DT > d.DSSTDAT_DT
+
+  - id: DM01
+    name: Age outside the inclusion criteria
+    form: DM
+    type: univariate
+    severity: high
+    query: "Age {value} is outside the protocol's inclusion range (50 and over). Please verify; if correct, an eligibility deviation may apply."
+    sql: |
+      SELECT SUBJECT, RECID, 'AGE', CAST(AGE AS VARCHAR), '' FROM DM WHERE AGE < 50 OR AGE > 100

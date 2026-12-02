@@ -1,0 +1,147 @@
+# Adverse-event verbatims as sites really type them, with the MedDRA preferred term (PT) a trained coder would
+# assign from the pilot study's dictionary. Written for this project; the PT is the label. "QUERY" means a coder
+# would not code it but query the site: two events in one entry, or too vague to code.
+# kinds: misspelling, abbreviation, lay term, extra detail, synonym, combined events (QUERY), vague (QUERY)
+- {verbatim: "HEADACH", pt: HEADACHE, kind: misspelling}
+- {verbatim: "DIZZYNESS", pt: DIZZINESS, kind: misspelling}
+- {verbatim: "DIAREA", pt: DIARRHOEA, kind: misspelling}
+- {verbatim: "DIARRHEA", pt: DIARRHOEA, kind: synonym}
+- {verbatim: "NAUSEOUS", pt: NAUSEA, kind: synonym}
+- {verbatim: "NAUSA", pt: NAUSEA, kind: misspelling}
+- {verbatim: "VOMMITING", pt: VOMITING, kind: misspelling}
+- {verbatim: "PRURITIS", pt: PRURITUS, kind: misspelling}
+- {verbatim: "ERYTHMA AT PATCH SITE", pt: APPLICATION SITE ERYTHEMA, kind: misspelling}
+- {verbatim: "SYNCOPY", pt: SYNCOPE, kind: misspelling}
+- {verbatim: "INSOMINA", pt: INSOMNIA, kind: misspelling}
+- {verbatim: "FATIGE", pt: FATIGUE, kind: misspelling}
+- {verbatim: "NASOPHARYNGITUS", pt: NASOPHARYNGITIS, kind: misspelling}
+- {verbatim: "HYPERTENTION", pt: HYPERTENSION, kind: misspelling}
+- {verbatim: "ATRIAL FIBRILATION", pt: ATRIAL FIBRILLATION, kind: misspelling}
+- {verbatim: "CONTUSSION LEFT ARM", pt: CONTUSION, kind: misspelling}
+- {verbatim: "ANXEITY", pt: ANXIETY, kind: misspelling}
+- {verbatim: "URTICARA", pt: URTICARIA, kind: misspelling}
+- {verbatim: "PALPITATONS", pt: PALPITATIONS, kind: misspelling}
+- {verbatim: "CONJUNCTIVITUS", pt: CONJUNCTIVITIS, kind: misspelling}
+- {verbatim: "UTI", pt: URINARY TRACT INFECTION, kind: abbreviation}
+- {verbatim: "URI", pt: UPPER RESPIRATORY TRACT INFECTION, kind: abbreviation}
+- {verbatim: "HTN", pt: HYPERTENSION, kind: abbreviation}
+- {verbatim: "AFIB", pt: ATRIAL FIBRILLATION, kind: abbreviation}
+- {verbatim: "A-FIB WITH RVR", pt: ATRIAL FIBRILLATION, kind: abbreviation}
+- {verbatim: "MI", pt: MYOCARDIAL INFARCTION, kind: abbreviation}
+- {verbatim: "TIA", pt: TRANSIENT ISCHAEMIC ATTACK, kind: abbreviation}
+- {verbatim: "SOB", pt: DYSPNOEA, kind: abbreviation}
+- {verbatim: "LBP", pt: BACK PAIN, kind: abbreviation}
+- {verbatim: "BPH", pt: BENIGN PROSTATIC HYPERPLASIA, kind: abbreviation}
+- {verbatim: "PVCS ON ECG", pt: VENTRICULAR EXTRASYSTOLES, kind: abbreviation}
+- {verbatim: "PACS", pt: SUPRAVENTRICULAR EXTRASYSTOLES, kind: abbreviation}
+- {verbatim: "RBBB", pt: BUNDLE BRANCH BLOCK RIGHT, kind: abbreviation}
+- {verbatim: "2ND DEGREE AV BLOCK", pt: ATRIOVENTRICULAR BLOCK SECOND DEGREE, kind: abbreviation}
+- {verbatim: "ST DEPRESSION ON ECG", pt: ELECTROCARDIOGRAM ST SEGMENT DEPRESSION, kind: abbreviation}
+- {verbatim: "T WAVE INVERSION", pt: ELECTROCARDIOGRAM T WAVE INVERSION, kind: abbreviation}
+- {verbatim: "WPW", pt: WOLFF-PARKINSON-WHITE SYNDROME, kind: abbreviation}
+- {verbatim: "ELEVATED CPK", pt: BLOOD CREATINE PHOSPHOKINASE INCREASED, kind: abbreviation}
+- {verbatim: "HIGH WBC", pt: WHITE BLOOD CELL COUNT INCREASED, kind: abbreviation}
+- {verbatim: "INCREASED BLOOD SUGAR", pt: BLOOD GLUCOSE INCREASED, kind: synonym}
+- {verbatim: "ITCHING AT PATCH SITE", pt: APPLICATION SITE PRURITUS, kind: lay term}
+- {verbatim: "ITCHY SKIN ALL OVER", pt: PRURITUS GENERALISED, kind: lay term}
+- {verbatim: "REDNESS WHERE PATCH WAS APPLIED", pt: APPLICATION SITE ERYTHEMA, kind: lay term}
+- {verbatim: "SKIN REDNESS", pt: ERYTHEMA, kind: lay term}
+- {verbatim: "THROWING UP", pt: VOMITING, kind: lay term}
+- {verbatim: "UPSET STOMACH", pt: DYSPEPSIA, kind: lay term}
+- {verbatim: "HEARTBURN", pt: DYSPEPSIA, kind: lay term}
+- {verbatim: "LOOSE STOOLS", pt: DIARRHOEA, kind: lay term}
+- {verbatim: "PASSING GAS", pt: FLATULENCE, kind: lay term}
+- {verbatim: "STOMACH ACHE", pt: ABDOMINAL PAIN, kind: lay term}
+- {verbatim: "COMMON COLD", pt: NASOPHARYNGITIS, kind: lay term}
+- {verbatim: "HEAD COLD", pt: NASOPHARYNGITIS, kind: lay term}
+- {verbatim: "THE FLU", pt: INFLUENZA, kind: lay term}
+- {verbatim: "STUFFY NOSE", pt: NASAL CONGESTION, kind: lay term}
+- {verbatim: "RUNNY NOSE", pt: RHINORRHOEA, kind: lay term}
+- {verbatim: "SORE THROAT", pt: PHARYNGOLARYNGEAL PAIN, kind: lay term}
+- {verbatim: "NOSE BLEED", pt: EPISTAXIS, kind: lay term}
+- {verbatim: "SHORT OF BREATH ON EXERTION", pt: DYSPNOEA, kind: lay term}
+- {verbatim: "FAINTED", pt: SYNCOPE, kind: lay term}
+- {verbatim: "PASSED OUT IN BATHROOM", pt: SYNCOPE, kind: lay term}
+- {verbatim: "FELL AT HOME", pt: FALL, kind: lay term}
+- {verbatim: "BRUISE ON LEFT LEG", pt: CONTUSION, kind: lay term}
+- {verbatim: "SKIN TEAR", pt: SKIN LACERATION, kind: lay term}
+- {verbatim: "SCRAPE ON KNEE", pt: EXCORIATION, kind: lay term}
+- {verbatim: "BROKEN HIP", pt: HIP FRACTURE, kind: lay term}
+- {verbatim: "SLEEPY", pt: SOMNOLENCE, kind: lay term}
+- {verbatim: "DROWSINESS", pt: SOMNOLENCE, kind: synonym}
+- {verbatim: "TROUBLE SLEEPING", pt: INSOMNIA, kind: lay term}
+- {verbatim: "CAN'T FALL ASLEEP", pt: INSOMNIA, kind: lay term}
+- {verbatim: "TIREDNESS", pt: FATIGUE, kind: lay term}
+- {verbatim: "WEAKNESS", pt: ASTHENIA, kind: lay term}
+- {verbatim: "MUSCLE WEAKNESS IN LEGS", pt: MUSCULAR WEAKNESS, kind: lay term}
+- {verbatim: "MUSCLE CRAMPS", pt: MUSCLE SPASMS, kind: lay term}
+- {verbatim: "JOINT PAIN", pt: ARTHRALGIA, kind: lay term}
+- {verbatim: "SORE KNEES", pt: ARTHRALGIA, kind: lay term}
+- {verbatim: "PAIN IN RIGHT SHOULDER", pt: SHOULDER PAIN, kind: lay term}
+- {verbatim: "SIDE PAIN", pt: FLANK PAIN, kind: lay term}
+- {verbatim: "SWOLLEN ANKLES", pt: OEDEMA PERIPHERAL, kind: lay term}
+- {verbatim: "LEG SWELLING", pt: OEDEMA PERIPHERAL, kind: lay term}
+- {verbatim: "SWELLING AT PATCH SITE", pt: APPLICATION SITE SWELLING, kind: lay term}
+- {verbatim: "SWEATING A LOT", pt: HYPERHIDROSIS, kind: lay term}
+- {verbatim: "EXCESSIVE SWEATING", pt: HYPERHIDROSIS, kind: synonym}
+- {verbatim: "SWEATY UNDER THE PATCH", pt: APPLICATION SITE PERSPIRATION, kind: lay term}
+- {verbatim: "CLAMMY", pt: COLD SWEAT, kind: lay term}
+- {verbatim: "SHIVERING", pt: CHILLS, kind: lay term}
+- {verbatim: "FEVER", pt: PYREXIA, kind: lay term}
+- {verbatim: "RAISED TEMPERATURE", pt: PYREXIA, kind: synonym}
+- {verbatim: "DROOLING", pt: SALIVARY HYPERSECRETION, kind: lay term}
+- {verbatim: "INCREASED SALIVA", pt: SALIVARY HYPERSECRETION, kind: lay term}
+- {verbatim: "NOT HUNGRY", pt: DECREASED APPETITE, kind: lay term}
+- {verbatim: "EATING MORE THAN USUAL", pt: INCREASED APPETITE, kind: lay term}
+- {verbatim: "LOST WEIGHT", pt: WEIGHT DECREASED, kind: lay term}
+- {verbatim: "CONFUSED", pt: CONFUSIONAL STATE, kind: lay term}
+- {verbatim: "DISORIENTED", pt: DISORIENTATION, kind: synonym}
+- {verbatim: "RESTLESS AND AGITATED", pt: AGITATION, kind: lay term}
+- {verbatim: "FEELING DOWN", pt: DEPRESSED MOOD, kind: lay term}
+- {verbatim: "NERVOUSNESS", pt: ANXIETY, kind: synonym}
+- {verbatim: "CRANKY", pt: IRRITABILITY, kind: lay term}
+- {verbatim: "UNSTEADY ON FEET", pt: BALANCE DISORDER, kind: lay term}
+- {verbatim: "ROOM SPINNING", pt: VERTIGO, kind: lay term}
+- {verbatim: "LIGHTHEADED", pt: DIZZINESS, kind: lay term}
+- {verbatim: "BLURRY VISION", pt: VISION BLURRED, kind: lay term}
+- {verbatim: "PINK EYE", pt: CONJUNCTIVITIS, kind: lay term}
+- {verbatim: "EAR INFECTION LEFT", pt: EAR INFECTION, kind: extra detail}
+- {verbatim: "BLADDER INFECTION", pt: CYSTITIS, kind: lay term}
+- {verbatim: "FREQUENT URINATION", pt: POLLAKIURIA, kind: lay term}
+- {verbatim: "URGENT NEED TO URINATE", pt: MICTURITION URGENCY, kind: lay term}
+- {verbatim: "BLOOD IN STOOL FROM RECTUM", pt: RECTAL HAEMORRHAGE, kind: lay term}
+- {verbatim: "CHEST TIGHTNESS", pt: CHEST DISCOMFORT, kind: lay term}
+- {verbatim: "HEART ATTACK", pt: MYOCARDIAL INFARCTION, kind: lay term}
+- {verbatim: "MINI STROKE", pt: TRANSIENT ISCHAEMIC ATTACK, kind: lay term}
+- {verbatim: "SLOW HEART RATE", pt: BRADYCARDIA, kind: lay term}
+- {verbatim: "FAST HEARTBEAT", pt: TACHYCARDIA, kind: lay term}
+- {verbatim: "IRREGULAR PULSE", pt: HEART RATE IRREGULAR, kind: lay term}
+- {verbatim: "LOW BLOOD PRESSURE", pt: HYPOTENSION, kind: lay term}
+- {verbatim: "HIGH BLOOD PRESSURE", pt: HYPERTENSION, kind: lay term}
+- {verbatim: "BLISTERS ON SKIN", pt: BLISTER, kind: lay term}
+- {verbatim: "BLISTERS UNDER THE PATCH", pt: APPLICATION SITE VESICLES, kind: lay term}
+- {verbatim: "HIVES", pt: URTICARIA, kind: lay term}
+- {verbatim: "ITCHY RASH", pt: RASH PRURITIC, kind: lay term}
+- {verbatim: "RED BLOTCHY RASH", pt: RASH ERYTHEMATOUS, kind: lay term}
+- {verbatim: "SKIN IRRITATION FROM PATCH", pt: APPLICATION SITE IRRITATION, kind: lay term}
+- {verbatim: "PAIN WHERE PATCH APPLIED", pt: APPLICATION SITE PAIN, kind: lay term}
+- {verbatim: "PATCH SITE FEELS WARM", pt: APPLICATION SITE WARMTH, kind: lay term}
+- {verbatim: "BURNING FEELING ON SKIN", pt: BURNING SENSATION, kind: lay term}
+- {verbatim: "SMELLS THINGS WRONG", pt: PAROSMIA, kind: lay term}
+- {verbatim: "POST NASAL DRIP", pt: POSTNASAL DRIP, kind: synonym}
+- {verbatim: "CHEST COLD", pt: LOWER RESPIRATORY TRACT INFECTION, kind: lay term}
+- {verbatim: "MILD HEADACHE, FRONTAL, INTERMITTENT", pt: HEADACHE, kind: extra detail}
+- {verbatim: "WORSENING OF HIGH BLOOD PRESSURE", pt: HYPERTENSION, kind: extra detail}
+- {verbatim: "PNEUMONIA RIGHT LOWER LOBE", pt: PNEUMONIA, kind: extra detail}
+- {verbatim: "NAUSEA AND VOMITING", pt: QUERY, kind: combined events}
+- {verbatim: "DIZZINESS AND FALL", pt: QUERY, kind: combined events}
+- {verbatim: "HEADACHE, FATIGUE", pt: QUERY, kind: combined events}
+- {verbatim: "RASH AND ITCHING ON ARMS", pt: QUERY, kind: combined events}
+- {verbatim: "COUGH WITH FEVER", pt: QUERY, kind: combined events}
+- {verbatim: "FELT UNWELL", pt: MALAISE, kind: vague}
+- {verbatim: "NOT FEELING RIGHT", pt: MALAISE, kind: vague}
+- {verbatim: "PROBLEM WITH SKIN", pt: QUERY, kind: vague}
+- {verbatim: "PAIN", pt: PAIN, kind: vague}
+- {verbatim: "STOMACH ISSUES", pt: QUERY, kind: vague}
+- {verbatim: "SEE NOTE", pt: QUERY, kind: vague}
+- {verbatim: "ABNORMAL LAB", pt: QUERY, kind: vague}
