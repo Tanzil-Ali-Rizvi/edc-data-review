@@ -54,7 +54,7 @@ checks:
                   LAG(VISIT) OVER (PARTITION BY SUBJECT ORDER BY VISITNUM) AS prev_visit
         FROM SV WHERE VISITNUM < 100)
       SELECT SUBJECT, RECID, 'VISDAT', VISDAT,
-             VISIT || ' (' || VISDAT || ') is dated before ' || prev_visit || ' (' || CAST(prev_dt AS VARCHAR) || ').'
+             VISIT || ' (' || VISDAT || ') is dated before ' || prev_visit || ' (' || upper(strftime(prev_dt, '%d-%b-%Y')) || ').'
       FROM v WHERE VISDAT_DT < prev_dt
 
   - id: DT04
