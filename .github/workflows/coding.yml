@@ -2,6 +2,10 @@ name: AE coding benchmark
 # Runs the LLM-assisted coder (gpt-oss-120b on Groq) on coding/verbatims.yaml and commits results/coding.*.
 on:
   workflow_dispatch:
+    inputs:
+      model:
+        description: "Groq model"
+        default: "openai/gpt-oss-120b"
 
 permissions:
   contents: write
@@ -11,6 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      CODING_MODEL: ${{ inputs.model }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

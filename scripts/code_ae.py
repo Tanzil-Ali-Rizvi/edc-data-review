@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from edc.coding import Dictionary, llm_code, load_verbatims, score  # noqa: E402
 
 MODEL = os.getenv("CODING_MODEL", "openai/gpt-oss-120b")
+PAUSE_S = float(os.getenv("CODING_PAUSE_S", "45"))  # Groq's free tier allows 8K tokens a minute; one call is ~4K
 
 
 class GatewayChat:
@@ -33,17 +34,21 @@ class GatewayChat:
             "require_auth": False, "cache": {"enabled": False},
             "retry": {"attempts_per_target": 4, "backoff_s": 2.0, "max_retry_after_s": 60},
         }))  # fmt: skip
+        self.calls = 0
 
     async def chat(self, messages, json_mode=False):
         from llmgw.gateway import GatewayError
 
+        if self.calls:
+            await asyncio.sleep(PAUSE_S)
+        self.calls += 1
         body = {"model": "coding", "messages": messages, "temperature": 0}
         if json_mode:
             body["response_format"] = {"type": "json_object"}
         try:
             out = await self.gw.chat(body, None)
         except GatewayError as e:
-            print("LLM error:", e.status, e.message[:200], file=sys.stderr)
+            print("LLM error:", e.status, e.message[:200], json.dumps(e.extra)[:600], file=sys.stderr)
             return None, 0.0, 0
         data = out.body or {}
         content = ((data.get("choices") or [{}])[0].get("message") or {}).get("content")
